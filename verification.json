@@ -1,0 +1,5072 @@
+{
+  "rule": {
+    "id": "SUM",
+    "displayName": "Sum",
+    "metrics": [
+      "",
+      "g+c+a"
+    ],
+    "manifold": {
+      "id": "VICTORY_AREA",
+      "displayName": "@aV",
+      "measurePoint": 1,
+      "puzzleTypes": [
+        "NORMAL",
+        "POLYMER_HEIGHT",
+        "POLYMER_WIDTH",
+        "POLYMER_SKEW"
+      ],
+      "metrics": [
+        "O",
+        "g",
+        "c",
+        "a",
+        "L",
+        "i",
+        "T"
+      ]
+    }
+  },
+  "engine_sha256": "2d7a514ffd1f8b2ec308b70160e00dc73fd1739b605a17baeae7a049011004f6",
+  "runner_sha256": "1160e6ccc33757a450f4750420e4d39ed8e823557d4523c6a2706e8517a32455",
+  "omsim_sha256": "36256b4ac98caff25e27bf8dd587c10f75f654aa584c4442264623169851f8c0",
+  "legacy_sha256": "ab13ee1542a6e2e5158478f624ac40d5a7acae366865552e5b16654271889ed3",
+  "results": [
+    {
+      "id": "P312",
+      "name": "Guipure Lace",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P312/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P312/file",
+        "checked_utc": "2026-12-13T16:01:25.304636+00:00",
+        "record": {
+          "id": "410g-1574i-272c-266a-9h",
+          "puzzle": {
+            "id": "P312",
+            "displayName": "Guipure Lace",
+            "group": {
+              "id": "JOURNAL_CVIII_XII",
+              "displayName": "CVIII Issue XII",
+              "collection": {
+                "id": "JOURNAL_CVIII",
+                "displayName": "Journal CVIII"
+              }
+            },
+            "type": "POLYMER_HEIGHT"
+          },
+          "score": {
+            "cost": 410,
+            "instructions": 1574,
+            "overlap": false,
+            "trackless": false,
+            "cycles": 272,
+            "area": 266,
+            "height": 9,
+            "width": null,
+            "boundingHex": null,
+            "looping": false,
+            "rate": null,
+            "areaINF": null,
+            "heightINF": null,
+            "widthINF": null,
+            "boundingHexINF": null
+          },
+          "smartFormattedScore": "410g/272c/266a (g+c+a=948)",
+          "fullFormattedScore": "410g/272c/266a/1574i/9h",
+          "gif": "https://files.mors.technology/GUIPURE_LACE/410g-272c-266a-1574i-c34a4b33.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/5565748b/P312/410g-1574i-272c-266a-9h",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": null,
+          "author": null
+        }
+      },
+      "puzzle_sha256": "4711ed906b5633c3b4cf36fdff83d195f3d27bec4794880dba7b8e4ef52059b8",
+      "seed_sha256": "c34a4b3372fb0f74347a15363e7549ded681d5703ab2e81525accc04e9d50a46",
+      "previous": 948,
+      "old_game": {
+        "cost": 410,
+        "cycles": 272,
+        "area": 266,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            272,
+            [
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "10a0d11616f5f72bfd46d170851210170b8d0de59c98f007b64b6973eecfc7b0",
+        "legacy_cli": "ERROR: collision during motion phase on cycle 29 at (-2, -1)"
+      },
+      "edits": [
+        [
+          "swap",
+          2,
+          15
+        ],
+        [
+          "swap",
+          6,
+          29
+        ],
+        [
+          "erase",
+          2,
+          13
+        ],
+        [
+          "start",
+          2,
+          3,
+          [
+            "keep",
+            10
+          ]
+        ],
+        [
+          "start",
+          1,
+          3,
+          [
+            "keep",
+            5
+          ]
+        ]
+      ],
+      "rows": [
+        "...........rrrrrrrR..rrrRR.R......Rr...........PrrrrrrrR..rrrRR.R......Rr...........PrrrrrrrR..rrrRR.R......Rr...........PrrrrrrrR..rrrRR.R......Rr...........PrrrrrrrR..rrrRR.R......Rr...........PrrrrrrrR..rrrRR.R......Rr...........PrrrrrrrR..rrrRR.........r...........",
+        "...GAgaGr.agGaagaRGrgRaGrAgaRGaraaagaR..GAgaGr.agGaagaRGrgRaGrAgaRGaraaagaR..GAgaGr.agGaagaRGrgRaGrAgaRGaraaagaR..GAgaGr.agGaagaRGrgRaGrAgaRGaraaagaR..GAgaGr.agGaagaRGrgRaGrAgaRGaraaagaR..GAgaGr.agGaagaRGrgRaGrAgaRGaraaagaR..GAgaGrag.GaagaR...aGrAgaRGaraaagraGAa.agGaaa",
+        "GRgGRgGRgG.GgRg.GRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRg.GRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRg.GRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRg.GRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRg.GRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRg.GRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRg.GRgGRgGRgGRg...................",
+        "GrrRAarGrAgar..GrrRAgar.GrrRAgarPGrrRAgar.GrrRAgar..GrrRAgar.GrrRAgarPGrrRAgar.GrrRAgar..GrrRAgar.GrrRAgarPGrrRAgar.GrrRAgar..GrrRAgar.GrrRAgarPGrrRAgar.GrrRAgar..GrrRAgar.GrrRAgarPGrrRAgar.GrrRAgar..GrrRAgar.GrrRAgarPGrrRAgar.GrrRAgar..GrrRAgar.GrrRAg.................",
+        "...agaGaaagaGaagaa.GaaagaGaaagaGaagaaGaaagaGaaagaGaagaa.GaaagaGaaagaGaagaaGaaagaGaaagaGaagaa.GaaagaGaaagaGaagaaGaaagaGaaagaGaagaa.GaaagaGaaagaGaagaaGaaagaGaaagaGaagaa.GaaagaGaaagaGaagaaGaaagaGaaagaGaagaa.GaaagaGaaagaGaagaaGaaagaGaaagaGaagaa.GaaagaGaaaga................",
+        "...GaagaaGagaaaGaaaga.GaagaaGaagaaGaaagaGaagaaGagaaaGaaaga.GaagaaGaagaaGaaagaGaagaaGagaaaGaaaga.GaagaaGaagaaGaaagaGaagaaGagaaaGaaaga.GaagaaGaagaaGaaagaGaagaaGagaaaGaaaga.GaagaaGaagaaGaaagaGaagaaGagaaaGaaaga.GaagaaGaagaaGaaagaGaagaaGagaaaGaaaga.GaagaaGaaga..............",
+        "..........GagArGRgrAGagAGgARRGAgrrGRgrAGAgaGagRGagArGRgrAGagAGAgRRGAgrrGRgrAGAgaGagRGagArGRgrAGagAGAgRRGAgrrGRgrAGAgaGagRGagArGRgrAGagAGAgRRGAgrrGRgrAGAgaGagRGagArGRgrAGagAGAgRRGAgrrGRgrAGAgaGagRGagArGRgrAGagAGAgRRGAgrrGRgrAGAgaGagRGagArGRgrAGagAGAgRRGAgrrGRPPRRPPAg..."
+      ],
+      "ref": [
+        410,
+        272,
+        266,
+        1574,
+        9,
+        null,
+        null
+      ],
+      "metrics": [
+        410,
+        269,
+        259,
+        1570,
+        9,
+        45,
+        20
+      ],
+      "best": {
+        "metrics": {
+          "cost": 410,
+          "cycles": 269,
+          "area": 259,
+          "instructions": 1570,
+          "height": 9,
+          "width*2": 45,
+          "minimum hexagon": 20,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 259
+        },
+        "game": {
+          "cost": 410,
+          "cycles": 269,
+          "area": 259,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              269,
+              [
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "caeb1a16de5f494591aabf7cac87aa723dc432d9160967ec07d28be286cd0b84",
+          "legacy_cli": "ERROR: collision during motion phase on cycle 26 at (-2, -1)"
+        },
+        "sha256": "63ccbf2c5504c7773311428bab32c826325bdf39dc23f1259eedd121658d70f7",
+        "total": 938,
+        "improvement": 10,
+        "file": "P312_SUM_938.solution"
+      }
+    },
+    {
+      "id": "P248",
+      "name": "Bandage Thread",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P248/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P248/file",
+        "checked_utc": "2026-12-13T16:01:22.369800+00:00",
+        "record": {
+          "id": "230g-67i-113c-83a-10h-13r-6a1-10h-L",
+          "puzzle": {
+            "id": "P248",
+            "displayName": "Bandage Thread",
+            "group": {
+              "id": "JOURNAL_X",
+              "displayName": "XCIX Issue X",
+              "collection": {
+                "id": "JOURNAL_XCIX",
+                "displayName": "Journal XCIX"
+              }
+            },
+            "type": "POLYMER_HEIGHT"
+          },
+          "score": {
+            "cost": 230,
+            "instructions": 67,
+            "overlap": false,
+            "trackless": false,
+            "cycles": 113,
+            "area": 83,
+            "height": 10,
+            "width": null,
+            "boundingHex": null,
+            "looping": true,
+            "rate": 13.0,
+            "areaINF": {
+              "level": 1,
+              "value": 6.0
+            },
+            "heightINF": {
+              "level": 0,
+              "value": 10.0
+            },
+            "widthINF": null,
+            "boundingHexINF": null
+          },
+          "smartFormattedScore": "230g/113c/83a/L (g+c+a=426)",
+          "fullFormattedScore": "230g/113c/83a/67i/10h/L@V 230g/13r/6a'/67i/10h@∞",
+          "gif": "https://files.mors.technology/BANDAGE_THREAD/230g-113c-83a-67i-6283d8c1.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/5565748b/P248/230g-67i-113c-83a-10h-13r-6a1-10h-L",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": null,
+          "author": null
+        }
+      },
+      "puzzle_sha256": "248553913bb234023b538c880e5cd65d25d4d5d5fdb63bd451009717c7f13173",
+      "seed_sha256": "6283d8c14e6a9798afb58b8c5ae31b0b9a00b3fd0cb211c31a221fbf5801e95d",
+      "previous": 426,
+      "old_game": {
+        "cost": 230,
+        "cycles": 113,
+        "area": 83,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            48,
+            [
+              1
+            ]
+          ],
+          [
+            61,
+            [
+              2
+            ]
+          ],
+          [
+            74,
+            [
+              3
+            ]
+          ],
+          [
+            87,
+            [
+              4
+            ]
+          ],
+          [
+            100,
+            [
+              5
+            ]
+          ],
+          [
+            113,
+            [
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "2fcb4aee7bbf9ffc76aeae21e873fdf442987ac54563d183fe8189bdbf0844c3",
+        "legacy_cli": "SUCCESS: 230/113/83/67"
+      },
+      "edits": [
+        [
+          "all",
+          4
+        ],
+        [
+          "all",
+          6
+        ],
+        [
+          "all",
+          3
+        ],
+        [
+          "swap",
+          3,
+          21
+        ],
+        [
+          "block",
+          2,
+          4
+        ]
+      ],
+      "rows": [
+        "...GRRgR..GRRgR.GRRgR..GRRgR.GRRgR..GRRgR.GRRgR..GRRgR.GRRgR..GRRgR.GRRgR..GRRgR.GRRgR..GRRgR.GRRgR..GRRgR",
+        "GARgarGARgar.GARgarGARgar.GARgarGARgar.GARgarGARgar.GARgarGARgar.GARgarGARgar.GARgarGARgar.GARgarGARgar.GA",
+        ".......AGaPPPrpppgR.AGaPPPrpppgR.AGaPPPrpppgR.AGaPPPrpppgR.AGaPPPrpppgR.AGaPPPrpppgR.AGaPPPrpppgR.AGaPPPrp",
+        "...........GRgrGgRrGRgr.GRgrGRgrGRgr.GRgrGRgrGRgr.GRgrGRgrGRgr.GRgrGRgrGRgr.GRgrGRgrGRgr.GRgrGRgrGRgr.GRgr",
+        "..................GpAaragAGagRAGpAaragAGagRAGpAaragAGagRAGpAaragAGagRAGpAaragAGagRAGpAaragAGagRAGpAaragAGa",
+        "..rgR..GrgR...GrgR..GrgR...GrgR..GrgR...GrgR..GrgR...GrgR..GrgR...GrgR..GrgR...GrgR..GrgR...GrgR..GrgR...G"
+      ],
+      "ref": [
+        230,
+        113,
+        83,
+        67,
+        10,
+        null,
+        null
+      ],
+      "metrics": [
+        230,
+        106,
+        81,
+        510,
+        10,
+        22,
+        10
+      ],
+      "best": {
+        "metrics": {
+          "cost": 230,
+          "cycles": 106,
+          "area": 81,
+          "instructions": 510,
+          "height": 10,
+          "width*2": 22,
+          "minimum hexagon": 10,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 81
+        },
+        "game": {
+          "cost": 230,
+          "cycles": 106,
+          "area": 81,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              41,
+              [
+                1
+              ]
+            ],
+            [
+              54,
+              [
+                2
+              ]
+            ],
+            [
+              67,
+              [
+                3
+              ]
+            ],
+            [
+              80,
+              [
+                4
+              ]
+            ],
+            [
+              93,
+              [
+                5
+              ]
+            ],
+            [
+              106,
+              [
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "dd5af0a3dcdec75d0b0f85aee6a27e7fd8c6ad7c31284260b9347ceb115984a2",
+          "legacy_cli": "SUCCESS: 230/106/81/510"
+        },
+        "sha256": "3d2645bc51d4c3812e2dcd359ec5124b36af1619794d0dd3f866b33838e0d92d",
+        "total": 417,
+        "improvement": 9,
+        "file": "P248_SUM_417.solution"
+      },
+      "loop": {
+        "metrics": {
+          "cost": 230,
+          "cycles": 106,
+          "area": 82,
+          "instructions": 67,
+          "height": 10,
+          "width*2": 23,
+          "minimum hexagon": 11,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 2338,
+          "throughput cycles": 13,
+          "throughput outputs": 1
+        },
+        "game": {
+          "cost": 230,
+          "cycles": 106,
+          "area": 82,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              41,
+              [
+                1
+              ]
+            ],
+            [
+              54,
+              [
+                2
+              ]
+            ],
+            [
+              67,
+              [
+                3
+              ]
+            ],
+            [
+              80,
+              [
+                4
+              ]
+            ],
+            [
+              93,
+              [
+                5
+              ]
+            ],
+            [
+              106,
+              [
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "8a08f75e51a5f50553d7f9650d65fef705f0544974ed75a085f436e39ef6d19f",
+          "legacy_cli": "SUCCESS: 230/106/82/67"
+        },
+        "sha256": "8cd130fa18e699e5764d1f1550aca502307787fe26806e125bc44a3f1ad14624",
+        "total": 418,
+        "improvement": 8,
+        "file": "P248_SUM_418_loop.solution"
+      }
+    },
+    {
+      "id": "w3817956797",
+      "name": "Faero Filament",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/w3817956797/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/w3817956797/file",
+        "checked_utc": "2026-12-13T16:01:25.355201+00:00",
+        "record": {
+          "id": "230g-116i-116c-86a-9h-15r-6a1-9h-L",
+          "puzzle": {
+            "id": "w3817956797",
+            "displayName": "Faero Filament",
+            "group": {
+              "id": "WEEKLIES_2",
+              "displayName": "Best Of Weeklies 2",
+              "collection": {
+                "id": "COMMUNITY",
+                "displayName": "Community"
+              }
+            },
+            "type": "POLYMER_HEIGHT",
+            "altIds": [
+              "OM2024Weeklies_FaeroFilament"
+            ]
+          },
+          "score": {
+            "cost": 230,
+            "instructions": 116,
+            "overlap": false,
+            "trackless": false,
+            "cycles": 116,
+            "area": 86,
+            "height": 9,
+            "width": null,
+            "boundingHex": null,
+            "looping": true,
+            "rate": 15.0,
+            "areaINF": {
+              "level": 1,
+              "value": 6.0
+            },
+            "heightINF": {
+              "level": 0,
+              "value": 9.0
+            },
+            "widthINF": null,
+            "boundingHexINF": null
+          },
+          "smartFormattedScore": "230g/116c/86a/L (g+c+a=432)",
+          "fullFormattedScore": "230g/116c/86a/116i/9h/L@V 230g/15r/6a'/116i/9h@∞",
+          "gif": "https://files.mors.technology/FAERO_FILAMENT/230g-116c-86a-116i-5367283f.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/09026c92/w3817956797/230g-116i-116c-86a-9h-15r-6a1-9h-L",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": "2026-10-21T05:28:58.509805370Z",
+          "author": null
+        }
+      },
+      "puzzle_sha256": "28cb2419d828001143ea84d5df6dc57a87ff7f45ff98d7adba05b94bc0f14bf3",
+      "seed_sha256": "5367283f02444ac27056baddd80cc9a058d2e91e40328599827e98989f8f3cbc",
+      "previous": 432,
+      "old_game": {
+        "cost": 230,
+        "cycles": 116,
+        "area": 86,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            36,
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            56,
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            66,
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            86,
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            96,
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            116,
+            [
+              6,
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "0fca257702b319042971ac2c111a4a0dfa45a076a2e382b0379c0aa523c0406d",
+        "legacy_cli": "ERROR: collision during motion phase on cycle 16 at (-7, -5)"
+      },
+      "edits": [
+        [
+          "all",
+          110
+        ],
+        [
+          "all",
+          1
+        ],
+        [
+          "all",
+          1
+        ],
+        [
+          "all",
+          0
+        ]
+      ],
+      "rows": [
+        ".........GAgaGA.AagaGAAagaGAAgaGAgaa...GAgaGA.AagaGAAagaGAAgaGAgaa...GAgaGA.AagaGAAagaGAAgaGAgaa...GAgaGA.AgaGA",
+        "..............AGAagaGAAagaGAAgaGAgaa........AGAagaGAAagaGAAgaGAgaa........AGAagaGAAagaGAAgaGAgaa........AGAgaGA",
+        ".GAAAgaaaGAAAg.aaaGAgaG.AAgaa..GAAAgaaaGAAAg.aaaGAgaG.AAgaa..GAAAgaaaGAAAg.aaaGAgaG.AAgaa..GAAAgaaaGAAAg.aaGAga",
+        "GAAgaaGA..A.AAgaaaaGA...AAgaaaGAAgaaGA..A.AAgaaaaGA...AAgaaaGAAgaaGA..A.AAgaaaaGA...AAgaaaGAAgaaGA..A.AAgaaaGA.",
+        "GrgGrgGrg.......GrgGrg.....GrgGrgGrgGrg.......GrgGrg.....GrgGrgGrgGrg.......GrgGrg.....GrgGrgGrgGrg.......GgGrg"
+      ],
+      "ref": [
+        230,
+        116,
+        86,
+        116,
+        9,
+        null,
+        null
+      ],
+      "metrics": [
+        230,
+        111,
+        86,
+        416,
+        9,
+        24,
+        12
+      ],
+      "best": {
+        "metrics": {
+          "cost": 230,
+          "cycles": 111,
+          "area": 86,
+          "instructions": 416,
+          "height": 9,
+          "width*2": 24,
+          "minimum hexagon": 12,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 86
+        },
+        "game": {
+          "cost": 230,
+          "cycles": 111,
+          "area": 86,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              33,
+              [
+                1,
+                1
+              ]
+            ],
+            [
+              53,
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              63,
+              [
+                3,
+                3
+              ]
+            ],
+            [
+              83,
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              93,
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              111,
+              [
+                6,
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "372b28f2de3003edb8aaf7be4a55c4e059f5d89c0f40219e2c2714e83c3d696a",
+          "legacy_cli": "ERROR: collision during motion phase on cycle 13 at (-7, -5)"
+        },
+        "sha256": "7058874272b01721efd65ef42986071dd5b0145bae293d30f4269e0502336f15",
+        "total": 427,
+        "improvement": 5,
+        "file": "w3817956797_SUM_427.solution"
+      },
+      "loop": {
+        "metrics": {
+          "cost": 230,
+          "cycles": 113,
+          "area": 86,
+          "instructions": 116,
+          "height": 9,
+          "width*2": 24,
+          "minimum hexagon": 12,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 2037,
+          "throughput cycles": 30,
+          "throughput outputs": 2
+        },
+        "game": {
+          "cost": 230,
+          "cycles": 113,
+          "area": 86,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              33,
+              [
+                1,
+                1
+              ]
+            ],
+            [
+              53,
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              63,
+              [
+                3,
+                3
+              ]
+            ],
+            [
+              83,
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              93,
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              113,
+              [
+                6,
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "e071f70a3b9bcf2e93b6ee8fde5e8338a97927c4bd6d9205163e58d9cf25a5ea",
+          "legacy_cli": "ERROR: collision during motion phase on cycle 13 at (-7, -5)"
+        },
+        "sha256": "5f69f784bb21f565f1780e52a7a470be6bc795183268a5ff5c857a0cbd9965de",
+        "total": 429,
+        "improvement": 3,
+        "file": "w3817956797_SUM_429_loop.solution"
+      }
+    },
+    {
+      "id": "P274",
+      "name": "Sparking Pyrite",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P274/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P274/file",
+        "checked_utc": "2026-12-13T16:01:23.216984+00:00",
+        "record": {
+          "id": "260g-69i-135c-112a-9h-14.5w-17b-22r-8a1-9h-2w1-2b1-L",
+          "puzzle": {
+            "id": "P274",
+            "displayName": "Sparking Pyrite",
+            "group": {
+              "id": "JOURNAL_CVIII_IV",
+              "displayName": "CVIII Issue IV",
+              "collection": {
+                "id": "JOURNAL_CVIII",
+                "displayName": "Journal CVIII"
+              }
+            },
+            "type": "NORMAL"
+          },
+          "score": {
+            "cost": 260,
+            "instructions": 69,
+            "overlap": false,
+            "trackless": false,
+            "cycles": 135,
+            "area": 112,
+            "height": 9,
+            "width": 14.5,
+            "boundingHex": 17,
+            "looping": true,
+            "rate": 22.0,
+            "areaINF": {
+              "level": 1,
+              "value": 8.0
+            },
+            "heightINF": {
+              "level": 0,
+              "value": 9.0
+            },
+            "widthINF": {
+              "level": 1,
+              "value": 2.0
+            },
+            "boundingHexINF": {
+              "level": 1,
+              "value": 2.0
+            }
+          },
+          "smartFormattedScore": "260g/135c/112a/L (g+c+a=507)",
+          "fullFormattedScore": "260g/135c/112a/69i/9h/14.5w/17b/L@V 260g/22r/8a'/69i/9h/2w'/2b'@∞",
+          "gif": "https://files.mors.technology/SPARKING_PYRITE/260g-135c-112a-69i-caf7b05a.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/5565748b/P274/260g-69i-135c-112a-9h-14.5w-17b-22r-8a1-9h-2w1-2b1-L",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": null,
+          "author": null
+        }
+      },
+      "puzzle_sha256": "e39e2d1a64902b3787ba1084cc9e060a3a2800578c9f502c1257899d01fba62d",
+      "seed_sha256": "caf7b05aed1354ccc8285d5205fc905e2a67c717ddd9c3791c66117ed0c35925",
+      "previous": 507,
+      "old_game": {
+        "cost": 260,
+        "cycles": 135,
+        "area": 112,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            14,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            25,
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            36,
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            47,
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            58,
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            69,
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            80,
+            [
+              4,
+              3
+            ]
+          ],
+          [
+            91,
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            102,
+            [
+              5,
+              4
+            ]
+          ],
+          [
+            113,
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            124,
+            [
+              6,
+              5
+            ]
+          ],
+          [
+            135,
+            [
+              6,
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "b1c78019decb2d3df85233452cb0e6c12accdd02099d8bb11469f03d19ae45f6",
+        "legacy_cli": "ERROR: collision during motion phase on cycle 22 at (-17, 0)"
+      },
+      "edits": [
+        [
+          "halt",
+          0,
+          126
+        ],
+        [
+          "halt",
+          0,
+          125
+        ]
+      ],
+      "rows": [
+        "GrPrAAgaaRRGrPrAAgaaRRGrPrAAgaaRRGrPrAAgaaRRGrPrAAgaaRRGrPrAAgaaRRGrPrAAgaaRRGrPrAAgaaRRGrPrAAgaaRRGrPrAAgaaRRGrPrAAgaaRRGrPr..........",
+        "...GRAPAPgaar.GRAPAPgaar.GRAPAPgaar.GRAPAPgaar.GRAPAPgaar.GRAPAPgaar.GRAPAPgaar.GRAPAPgaar.GRAPAPgaar.GRAPAPgaar.GRAPAPgaar.GRAPAPgaar.",
+        "...GrrgRR.....GrrgRR.....GrrgRR.....GrrgRR.....GrrgRR.....GrrgRR.....GrrgRR.....GrrgRR.....GrrgRR.....GrrgRR.....GrrgRR.....GrrgRR.....",
+        ".........GPrrgRR....GrrrgRRR...GPrrgRR....GrrrgRRR...GPrrgRR....GrrrgRRR...GPrrgRR....GrrrgRRR...GPrrgRR....GrrrgRRR...GPrrgRR....Grrrg"
+      ],
+      "ref": [
+        260,
+        135,
+        112,
+        69,
+        9,
+        29.0,
+        17
+      ],
+      "metrics": [
+        260,
+        135,
+        108,
+        404,
+        9,
+        27,
+        16
+      ],
+      "best": {
+        "metrics": {
+          "cost": 260,
+          "cycles": 135,
+          "area": 108,
+          "instructions": 404,
+          "height": 9,
+          "width*2": 27,
+          "minimum hexagon": 16,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 108
+        },
+        "game": {
+          "cost": 260,
+          "cycles": 135,
+          "area": 108,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              14,
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              25,
+              [
+                1,
+                1
+              ]
+            ],
+            [
+              36,
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              47,
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              58,
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              69,
+              [
+                3,
+                3
+              ]
+            ],
+            [
+              80,
+              [
+                4,
+                3
+              ]
+            ],
+            [
+              91,
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              102,
+              [
+                5,
+                4
+              ]
+            ],
+            [
+              113,
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              124,
+              [
+                6,
+                5
+              ]
+            ],
+            [
+              135,
+              [
+                6,
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "2b2991e86a625837db7c0c9e61da4e6e7f839e3c3205bad7eb571bc514d9d7f3",
+          "legacy_cli": "ERROR: collision during motion phase on cycle 22 at (-17, 0)"
+        },
+        "sha256": "9755128f255886dc695641e4d099e2a9e1ba540fee70ce1dc5247108cd731926",
+        "total": 503,
+        "improvement": 4,
+        "file": "P274_SUM_503.solution"
+      }
+    },
+    {
+      "id": "P278",
+      "name": "Lapidary Saw",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P278/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P278/file",
+        "checked_utc": "2026-12-13T16:01:23.909558+00:00",
+        "record": {
+          "id": "335g-172i-122c-140a-21h-15.5r-10a1-2h1-L",
+          "puzzle": {
+            "id": "P278",
+            "displayName": "Lapidary Saw",
+            "group": {
+              "id": "JOURNAL_CVIII_V",
+              "displayName": "CVIII Issue V",
+              "collection": {
+                "id": "JOURNAL_CVIII",
+                "displayName": "Journal CVIII"
+              }
+            },
+            "type": "POLYMER_HEIGHT"
+          },
+          "score": {
+            "cost": 335,
+            "instructions": 172,
+            "overlap": false,
+            "trackless": false,
+            "cycles": 122,
+            "area": 140,
+            "height": 21,
+            "width": null,
+            "boundingHex": null,
+            "looping": true,
+            "rate": 15.5,
+            "areaINF": {
+              "level": 1,
+              "value": 10.0
+            },
+            "heightINF": {
+              "level": 1,
+              "value": 2.0
+            },
+            "widthINF": null,
+            "boundingHexINF": null
+          },
+          "smartFormattedScore": "335g/122c/140a/L (g+c+a=597)",
+          "fullFormattedScore": "335g/122c/140a/172i/21h/L@V 335g/15.5r/10a'/172i/2h'@∞",
+          "gif": "https://files.mors.technology/LAPIDARY_SAW/335g-122c-140a-172i-925d9692.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/5565748b/P278/335g-172i-122c-140a-21h-15.5r-10a1-2h1-L",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": null,
+          "author": null
+        }
+      },
+      "puzzle_sha256": "3d5289b7c7477bb02cad2893aa22d53f3fda8b30d4656df6df3c9ecbdfec48ca",
+      "seed_sha256": "925d96929f50f60cf99a8d04979b48a424cac4cc2ad977079b91f7d6567aaa77",
+      "previous": 597,
+      "old_game": {
+        "cost": 335,
+        "cycles": 122,
+        "area": 140,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            44,
+            [
+              1
+            ]
+          ],
+          [
+            60,
+            [
+              2
+            ]
+          ],
+          [
+            75,
+            [
+              3
+            ]
+          ],
+          [
+            91,
+            [
+              4
+            ]
+          ],
+          [
+            106,
+            [
+              5
+            ]
+          ],
+          [
+            122,
+            [
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "52e02b14aba6be6edaf0eb313a6fdcd617393b842493c8cf12c449caebb26053",
+        "legacy_cli": "ERROR: collision during motion phase on cycle 27 at (-4, 1)"
+      },
+      "edits": [
+        [
+          "halt",
+          0,
+          115
+        ],
+        [
+          "skip",
+          5,
+          103
+        ],
+        [
+          "group",
+          113,
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          "group",
+          110,
+          [
+            0,
+            5
+          ]
+        ]
+      ],
+      "rows": [
+        "..GRgrGRgrGrgR...GRgrGRgrGrgR....GRgrGRgrGrgR...GRgrGRgrGrgR....GRgrGRgrGrgR...GRgrGRgrGrgR....GRgrGRgrGrgR...RgrG.......",
+        "....GRppgr.GRgrr.GRRppgr.GRgr......GRppgr.GRgrr.GRRppgr.GRgr......GRppgr.GRgrr.GRRppgr.GRgr......GRppgr.GRgrr.GRRpgr.GRgr",
+        "........GAppppRRRgrrraGAppppRRRgrrra...GAppppRRRgrrraGAppppRRRgrrra...GAppppRRRgrrraGAppppRRRgrrra...GAppppRRRgrraGAppppR",
+        ".............GRgrrGRRgr.....GRgrrGRRgr......GRgrrGRRgr.....GRgrrGRRgr......GRgrrGRRgr.....GRgrrGRRgr......GRgrrGRgr.....G",
+        "GRAgaGaagrAA.GagRRGragraa..GagAGRAgaGaagrAA.GagRRGragraa..GagAGRAgaGaagrAA.GagRRGragraa..GagAGRAgaGaagrAA.GagRRGrgraa..Ga",
+        "..........GragRAGragRA..GragRAGragRA.....GragRAGragRA..GragRAGragRA.....GragRAGragRA..GragRAGragRA.....ragRAGrgR..GragR..",
+        "...................GpRaAAgaGAgra..GpRaAAgaGAgra...GpRaAAgaGAgra..GpRaAAgaGAgra...GpRaAAgaGAgra..GpRaAAgaGAgra...GRaAAgaGA"
+      ],
+      "ref": [
+        335,
+        122,
+        140,
+        172,
+        21,
+        null,
+        null
+      ],
+      "metrics": [
+        335,
+        121,
+        137,
+        631,
+        21,
+        40,
+        14
+      ],
+      "best": {
+        "metrics": {
+          "cost": 335,
+          "cycles": 121,
+          "area": 137,
+          "instructions": 631,
+          "height": 21,
+          "width*2": 40,
+          "minimum hexagon": 14,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 137
+        },
+        "game": {
+          "cost": 335,
+          "cycles": 121,
+          "area": 137,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              44,
+              [
+                1
+              ]
+            ],
+            [
+              60,
+              [
+                2
+              ]
+            ],
+            [
+              75,
+              [
+                3
+              ]
+            ],
+            [
+              91,
+              [
+                4
+              ]
+            ],
+            [
+              106,
+              [
+                5
+              ]
+            ],
+            [
+              121,
+              [
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "c1ad96620388ca2d50c6635e2717d73f1649fd9ce4d8906dd3b38dd458397cde",
+          "legacy_cli": "ERROR: collision during motion phase on cycle 27 at (-4, 1)"
+        },
+        "sha256": "a639be5b61a181798c23d21a1e4bcf91857caaf45e7e7fa6984b0554d2fea68b",
+        "total": 593,
+        "improvement": 4,
+        "file": "P278_SUM_593.solution"
+      }
+    },
+    {
+      "id": "P314",
+      "name": "Universal Ointment",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P314/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P314/file",
+        "checked_utc": "2026-12-13T16:01:24.630735+00:00",
+        "record": {
+          "id": "355g-95i-128c-80a-12h-10.5w-8b-17r-80a-12h-10.5w-8b-L",
+          "puzzle": {
+            "id": "P314",
+            "displayName": "Universal Ointment",
+            "group": {
+              "id": "JOURNAL_CVIII_XII",
+              "displayName": "CVIII Issue XII",
+              "collection": {
+                "id": "JOURNAL_CVIII",
+                "displayName": "Journal CVIII"
+              }
+            },
+            "type": "NORMAL"
+          },
+          "score": {
+            "cost": 355,
+            "instructions": 95,
+            "overlap": false,
+            "trackless": false,
+            "cycles": 128,
+            "area": 80,
+            "height": 12,
+            "width": 10.5,
+            "boundingHex": 8,
+            "looping": true,
+            "rate": 17.0,
+            "areaINF": {
+              "level": 0,
+              "value": 80.0
+            },
+            "heightINF": {
+              "level": 0,
+              "value": 12.0
+            },
+            "widthINF": {
+              "level": 0,
+              "value": 10.5
+            },
+            "boundingHexINF": {
+              "level": 0,
+              "value": 8.0
+            }
+          },
+          "smartFormattedScore": "355g/128c/80a/L (g+c+a=563)",
+          "fullFormattedScore": "355g/128c/80a/95i/12h/10.5w/8b/L@V 355g/17r/80a/95i/12h/10.5w/8b@∞",
+          "gif": "https://files.mors.technology/UNIVERSAL_OINTMENT/355g-128c-80a-95i-c331264d.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/5565748b/P314/355g-95i-128c-80a-12h-10.5w-8b-17r-80a-12h-10.5w-8b-L",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": null,
+          "author": null
+        }
+      },
+      "puzzle_sha256": "dc35bb3bc47adf7f222fa288f34b59a5deb4caa45598620be65694abc9a507b1",
+      "seed_sha256": "c331264da827ce56bcc4eb3b6bccd515cf6998aa7a35a2378918b9b77334ca8c",
+      "previous": 563,
+      "old_game": {
+        "cost": 355,
+        "cycles": 128,
+        "area": 80,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            43,
+            [
+              1
+            ]
+          ],
+          [
+            60,
+            [
+              2
+            ]
+          ],
+          [
+            77,
+            [
+              3
+            ]
+          ],
+          [
+            94,
+            [
+              4
+            ]
+          ],
+          [
+            111,
+            [
+              5
+            ]
+          ],
+          [
+            128,
+            [
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "b1b3d8f883d86dc2938cc477b8e758dab24c8d587a65ea689c79b1dc96fd98ea",
+        "legacy_cli": "SUCCESS: 355/128/80/95"
+      },
+      "edits": [
+        [
+          "one",
+          2,
+          4,
+          8
+        ],
+        [
+          "start",
+          1,
+          1,
+          [
+            "keep",
+            6
+          ]
+        ],
+        [
+          "two",
+          1,
+          0,
+          0,
+          7,
+          1,
+          6
+        ]
+      ],
+      "rows": [
+        ".....rr.r..rr..r...rr....r..rr..r...rr....r..rr..r...rr....r..rr..r...rr....r..rr..r...rr....r..rr..r...rr....r..rr..r...rr.",
+        "GrgGrgGrgGrg.GrgGrg....GrgGrg.GrgGrg....GrgGrg.GrgGrg....GrgGrg.GrgGrg....GrgGrg.GrgGrg....GrgGrg.GrgGrg....GrgGrg.GrgGrg...",
+        ".....................GRRgrGRgr.GRgrr..GRRgrGRgr.GRgrr..GRRgrGRgr.GRgrr..GRRgrGRgr.GRgrr..GRRgrGRgr.GRgrr..GRRgrGRgr.GRgrr..G",
+        "..................GpRRPPPgrr.......GpRRPPPgrr.......GpRRPPPgrr.......GpRRPPPgrr.......GpRRPPPgrr.......GpRRPPPgrr.......GpRR",
+        ".GrgrrGRgRRGRgr...GrgrrGRgRRGRgr...GrgrrGRgRRGRgr...GrgrrGRgRRGRgr...GrgrrGRgRRGRgr...GrgrrGRgRRGRgr...GrgrrGRgRRGRgr...Grgr",
+        "..........................GAppaAppppaRgr...GAppaAppppaRgr...GAppaAppppaRgr...GAppaAppppaRgr...GAppaAppppaRgr...GAppaAppppaRg",
+        ".................GrPAragARGrAgaRRaGrPAragARGrAgaRRaGrPAragARGrAgaRRaGrPAragARGrAgaRRaGrPAragARGrAgaRRaGrPAragARGrAgaRRaGrPAr",
+        "..........................GpRpAg.ar........GpRpAg.ar........GpRpAg.ar........GpRpAg.ar........GpRpAg.ar........GpRpAg.ar...."
+      ],
+      "ref": [
+        355,
+        128,
+        80,
+        95,
+        12,
+        21.0,
+        8
+      ],
+      "metrics": [
+        355,
+        124,
+        80,
+        623,
+        12,
+        21,
+        8
+      ],
+      "best": {
+        "metrics": {
+          "cost": 355,
+          "cycles": 124,
+          "area": 80,
+          "instructions": 623,
+          "height": 12,
+          "width*2": 21,
+          "minimum hexagon": 8,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 80
+        },
+        "game": {
+          "cost": 355,
+          "cycles": 124,
+          "area": 80,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              39,
+              [
+                1
+              ]
+            ],
+            [
+              56,
+              [
+                2
+              ]
+            ],
+            [
+              73,
+              [
+                3
+              ]
+            ],
+            [
+              90,
+              [
+                4
+              ]
+            ],
+            [
+              107,
+              [
+                5
+              ]
+            ],
+            [
+              124,
+              [
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "c445565c334c8cfe17f1123b52160f0ddab1b023476126fa486709bf79255a57",
+          "legacy_cli": "SUCCESS: 355/124/80/623"
+        },
+        "sha256": "be5c6a832a56065ea010f2e5e6c9ae17794f5b94e0f10ecfb5b312e3b9898b1c",
+        "total": 559,
+        "improvement": 4,
+        "file": "P314_SUM_559.solution"
+      }
+    },
+    {
+      "id": "P299",
+      "name": "Blast Cordage",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P299/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P299/file",
+        "checked_utc": "2026-12-13T16:01:24.641947+00:00",
+        "record": {
+          "id": "205g-57i-88c-92a-7w-13r-10a1-7w-L",
+          "puzzle": {
+            "id": "P299",
+            "displayName": "Blast Cordage",
+            "group": {
+              "id": "JOURNAL_CVIII_IX",
+              "displayName": "CVIII Issue IX",
+              "collection": {
+                "id": "JOURNAL_CVIII",
+                "displayName": "Journal CVIII"
+              }
+            },
+            "type": "POLYMER_WIDTH"
+          },
+          "score": {
+            "cost": 205,
+            "instructions": 57,
+            "overlap": false,
+            "trackless": false,
+            "cycles": 88,
+            "area": 92,
+            "height": null,
+            "width": 7.0,
+            "boundingHex": null,
+            "looping": true,
+            "rate": 13.0,
+            "areaINF": {
+              "level": 1,
+              "value": 10.0
+            },
+            "heightINF": null,
+            "widthINF": {
+              "level": 0,
+              "value": 7.0
+            },
+            "boundingHexINF": null
+          },
+          "smartFormattedScore": "205g/88c/92a/L (g+c+a=385)",
+          "fullFormattedScore": "205g/88c/92a/57i/7w/L@V 205g/13r/10a'/57i/7w@∞",
+          "gif": "https://files.mors.technology/BLAST_CORDAGE/205g-88c-92a-57i-64c4dea7.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/2a3cf12c/P299/205g-57i-88c-92a-7w-13r-10a1-7w-L",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": "2026-12-12T05:25:18.031415356Z",
+          "author": null
+        }
+      },
+      "puzzle_sha256": "937490cead738db850a3964dba83e1b78608e0d79046f38f1eaf8510f0227166",
+      "seed_sha256": "64c4dea75f3ac8972be0393404349c2ee737cb31089aa012fb6d792f80aa65ba",
+      "previous": 385,
+      "old_game": {
+        "cost": 205,
+        "cycles": 88,
+        "area": 92,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            23,
+            [
+              1
+            ]
+          ],
+          [
+            36,
+            [
+              2
+            ]
+          ],
+          [
+            49,
+            [
+              3
+            ]
+          ],
+          [
+            62,
+            [
+              4
+            ]
+          ],
+          [
+            75,
+            [
+              5
+            ]
+          ],
+          [
+            88,
+            [
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "4128b4c12f837a1add61d8eb0e63702b84edec167fe1316c2a0f7ec828f09a7d",
+        "legacy_cli": "ERROR: collision during motion phase on cycle 21 at (-2, -1)"
+      },
+      "edits": [
+        [
+          "all",
+          1
+        ],
+        [
+          "start",
+          1,
+          2,
+          [
+            "keep",
+            1
+          ]
+        ],
+        [
+          "two",
+          1,
+          0,
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "rows": [
+        ".........GRgr.GRRgrr..GRgr.GRRgrr..GRgr.GRRgrr..GRgr.GRRgrr..GRgr.GRRgrr..GRgr.GRRgrr",
+        "..GRRrgrGRRrgr.GRRrgrGRRrgr.GRRrgrGRRrgr.GRRrgrGRRrgr.GRRrgrGRRrgr.GRRrgrGRRrgr.GRRrg",
+        "Grg.Gpprg.GpPrg..Gpprg.GpPrg..Gpprg.GpPrg..Gpprg.GpPrg..Gpprg.GpPrg..Gpprg.GpPrg..Gpp",
+        "..............GPAaAAAAgaaaaGPAaAAAAgaaaaGPAaAAAAgaaaaGPAaAAAAgaaaaGPAaAAAAgaaaaGPAaAA",
+        "GRPpgrGRPpgrGRPpgr.GRPpgrGRPpgr.GRPpgrGRPpgr.GRPpgrGRPpgr.GRPpgrGRPpgr.GRPpgrGRPpgr.G"
+      ],
+      "ref": [
+        205,
+        88,
+        92,
+        57,
+        null,
+        14.0,
+        null
+      ],
+      "metrics": [
+        205,
+        85,
+        92,
+        353,
+        17,
+        14,
+        16
+      ],
+      "best": {
+        "metrics": {
+          "cost": 205,
+          "cycles": 85,
+          "area": 92,
+          "instructions": 353,
+          "height": 17,
+          "width*2": 14,
+          "minimum hexagon": 16,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 92
+        },
+        "game": {
+          "cost": 205,
+          "cycles": 85,
+          "area": 92,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              20,
+              [
+                1
+              ]
+            ],
+            [
+              33,
+              [
+                2
+              ]
+            ],
+            [
+              46,
+              [
+                3
+              ]
+            ],
+            [
+              59,
+              [
+                4
+              ]
+            ],
+            [
+              72,
+              [
+                5
+              ]
+            ],
+            [
+              85,
+              [
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "42a21d2fa9154f98126af62a876fd8e14f1946ad2a9c8a5fffdf42487777fb93",
+          "legacy_cli": "ERROR: collision during motion phase on cycle 18 at (-2, -1)"
+        },
+        "sha256": "ada129746b0d1b4b0471ec1c50ce6bde56daacf1d5bdd2e8beea713f1fe40c0c",
+        "total": 382,
+        "improvement": 3,
+        "file": "P299_SUM_382.solution"
+      }
+    },
+    {
+      "id": "P256",
+      "name": "Lodestone",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P256/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P256/file",
+        "checked_utc": "2026-12-13T16:01:23.228968+00:00",
+        "record": {
+          "id": "250g-71i-185c-56a-8h-8w-6b-28r-56a-8h-8w-6b-L",
+          "puzzle": {
+            "id": "P256",
+            "displayName": "Lodestone",
+            "group": {
+              "id": "JOURNAL_CVIII_I",
+              "displayName": "CVIII Issue I",
+              "collection": {
+                "id": "JOURNAL_CVIII",
+                "displayName": "Journal CVIII"
+              }
+            },
+            "type": "NORMAL"
+          },
+          "score": {
+            "cost": 250,
+            "instructions": 71,
+            "overlap": false,
+            "trackless": false,
+            "cycles": 185,
+            "area": 56,
+            "height": 8,
+            "width": 8.0,
+            "boundingHex": 6,
+            "looping": true,
+            "rate": 28.0,
+            "areaINF": {
+              "level": 0,
+              "value": 56.0
+            },
+            "heightINF": {
+              "level": 0,
+              "value": 8.0
+            },
+            "widthINF": {
+              "level": 0,
+              "value": 8.0
+            },
+            "boundingHexINF": {
+              "level": 0,
+              "value": 6.0
+            }
+          },
+          "smartFormattedScore": "250g/185c/56a/L (g+c+a=491)",
+          "fullFormattedScore": "250g/185c/56a/71i/8h/8w/6b/L@V 250g/28r/56a/71i/8h/8w/6b@∞",
+          "gif": "https://files.mors.technology/LODESTONE/250g-185c-56a-71i-57044965.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/5565748b/P256/250g-71i-185c-56a-8h-8w-6b-28r-56a-8h-8w-6b-L",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": null,
+          "author": null
+        }
+      },
+      "puzzle_sha256": "0f40e21bc91a8d894aacf7458bc1034e52c50f78af1e6d1ce5df3a4e8d553869",
+      "seed_sha256": "57044965762b869a63012bc4ac902a1cee4e824d1fee7a465e1b546680084d8d",
+      "previous": 491,
+      "old_game": {
+        "cost": 250,
+        "cycles": 185,
+        "area": 56,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            45,
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            62,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            73,
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            90,
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            101,
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            118,
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            129,
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            146,
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            157,
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            174,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            185,
+            [
+              6,
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "20f0bc98b0d264c2eac7ba55e9d124499ba9f79147580ac52ba9d014c05986c5",
+        "legacy_cli": "ERROR: collision during motion phase on cycle 27 at (1, 0)"
+      },
+      "edits": [
+        [
+          "start",
+          2,
+          1,
+          [
+            "keep",
+            12
+          ]
+        ]
+      ],
+      "rows": [
+        ".............Grrrg....GrrrgGrrrg....GrrrgGrrrg....GrrrgGrrrg....GrrrgGrrrg....GrrrgGrrrg....GrrrgGrrrg....GrrrgGrrrg....GrrrgGrrrg....GrrrgGrrrg....GrrrgGrrrg....GrrrgGrrrg....GrrrgGr",
+        "GrrgRRGrAgRaGrrgRRGrAgRa..GrrgRRGrAgRa..GrrgRRGrAgRa..GrrgRRGrAgRa..GrrgRRGrAgRa..GrrgRRGrAgRa..GrrgRRGrAgRa..GrrgRRGrAgRa..GrrgRRGrAgRa..GrrgRRGrAgRa..GrrgRRGrAgRa..GrrgRRGrAgRa..Grr",
+        ".....GArpppRrPgGagRGArpppRrPgGagRGArpppRrPgGagRGArpppRrPgGagRGArpppRrPgGagRGArpppRrPgGagRGArpppRrPgGagRGArpppRrPgGagRGArpppRrPgGagRGArpppRrPgGagRGArpppRrPgGagRGArpppRrPgGagRGArpppRrPg",
+        "....GRg..GRg..GRg.GRg..GRg..GRg.GRg..GRg..GRg.GRg..GRg..GRg.GRg..GRg..GRg.GRg..GRg..GRg.GRg..GRg..GRg.GRg..GRg..GRg.GRg..GRg..GRg.GRg..GRg..GRg.GRg..GRg..GRg.GRg..GRg..GRg.GRg..GRg..G",
+        "...................GAgaGrAgRGrgRaGAgaGrAgRGrgRaGAgaGrAgRGrgRaGAgaGrAgRGrgRaGAgaGrAgRGrgRaGAgaGrAgRGrgRaGAgaGrAgRGrgRaGAgaGrAgRGrgRaGAgaGrAgRGrgRaGAgaGrAgRGrgRaGAgaGrAgRGrgRaGAgaGrAgRG",
+        "....GRgr.GRgr.GRgrGRgr.GRgr.GRgrGRgr.GRgr.GRgrGRgr.GRgr.GRgrGRgr.GRgr.GRgrGRgr.GRgr.GRgrGRgr.GRgr.GRgrGRgr.GRgr.GRgrGRgr.GRgr.GRgrGRgr.GRgr.GRgrGRgr.GRgr.GRgrGRgr.GRgr.GRgrGRgr.GRgr.G"
+      ],
+      "ref": [
+        250,
+        185,
+        56,
+        71,
+        8,
+        16.0,
+        6
+      ],
+      "metrics": [
+        250,
+        183,
+        56,
+        891,
+        8,
+        16,
+        6
+      ],
+      "best": {
+        "metrics": {
+          "cost": 250,
+          "cycles": 183,
+          "area": 56,
+          "instructions": 891,
+          "height": 8,
+          "width*2": 16,
+          "minimum hexagon": 6,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 56
+        },
+        "game": {
+          "cost": 250,
+          "cycles": 183,
+          "area": 56,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              32,
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              43,
+              [
+                1,
+                1
+              ]
+            ],
+            [
+              60,
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              71,
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              88,
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              99,
+              [
+                3,
+                3
+              ]
+            ],
+            [
+              116,
+              [
+                3,
+                4
+              ]
+            ],
+            [
+              127,
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              144,
+              [
+                4,
+                5
+              ]
+            ],
+            [
+              155,
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              172,
+              [
+                5,
+                6
+              ]
+            ],
+            [
+              183,
+              [
+                6,
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "30ebd4aaba345fd95183ddaf8cc35e6a35338165641d7f47850586c2c0f88ea7",
+          "legacy_cli": "ERROR: collision during motion phase on cycle 25 at (1, 0)"
+        },
+        "sha256": "032cb234f358df083e14737d58496329377cc04d45a69b6ad470e74daa0ba4ef",
+        "total": 489,
+        "improvement": 2,
+        "file": "P256_SUM_489.solution"
+      }
+    },
+    {
+      "id": "P306",
+      "name": "Rockwool Fiber",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P306/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P306/file",
+        "checked_utc": "2026-12-13T16:01:22.389958+00:00",
+        "record": {
+          "id": "240g-151i-236c-128a-10w-34r-12a1-10w-L",
+          "puzzle": {
+            "id": "P306",
+            "displayName": "Rockwool Fiber",
+            "group": {
+              "id": "JOURNAL_CVIII_XI",
+              "displayName": "CVIII Issue XI",
+              "collection": {
+                "id": "JOURNAL_CVIII",
+                "displayName": "Journal CVIII"
+              }
+            },
+            "type": "POLYMER_WIDTH"
+          },
+          "score": {
+            "cost": 240,
+            "instructions": 151,
+            "overlap": false,
+            "trackless": false,
+            "cycles": 236,
+            "area": 128,
+            "height": null,
+            "width": 10.0,
+            "boundingHex": null,
+            "looping": true,
+            "rate": 34.0,
+            "areaINF": {
+              "level": 1,
+              "value": 12.0
+            },
+            "heightINF": null,
+            "widthINF": {
+              "level": 0,
+              "value": 10.0
+            },
+            "boundingHexINF": null
+          },
+          "smartFormattedScore": "240g/236c/128a/L (g+c+a=604)",
+          "fullFormattedScore": "240g/236c/128a/151i/10w/L@V 240g/34r/12a'/151i/10w@∞",
+          "gif": "https://files.mors.technology/ROCKWOOL_FIBER/240g-236c-128a-151i-594cda36.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/85476211/P306/240g-151i-236c-128a-10w-34r-12a1-10w-L",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": "2026-10-19T01:43:56.903190787Z",
+          "author": null
+        }
+      },
+      "puzzle_sha256": "cb6b3625a33c678a3c17ef9d8df4d164b1132f9c6513d4f700b62333a8d94ac7",
+      "seed_sha256": "594cda36f10c19eccacceac59c06f1a5b86cdcd699fe4eb779a399b452a3ba66",
+      "previous": 604,
+      "old_game": {
+        "cost": 240,
+        "cycles": 236,
+        "area": 128,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            66,
+            [
+              1
+            ]
+          ],
+          [
+            100,
+            [
+              2
+            ]
+          ],
+          [
+            134,
+            [
+              3
+            ]
+          ],
+          [
+            168,
+            [
+              4
+            ]
+          ],
+          [
+            202,
+            [
+              5
+            ]
+          ],
+          [
+            236,
+            [
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "7e95873ca667a0611e680c4862053d852c5439ec2d7482fe43b130bc9e348835",
+        "legacy_cli": "ERROR: solution reached limit for maximum number of collision checks on cycle 48430 at (0, 0)"
+      },
+      "edits": [
+        [
+          "except",
+          4,
+          225,
+          1,
+          221
+        ],
+        [
+          "except",
+          1,
+          225,
+          0,
+          221
+        ]
+      ],
+      "rows": [
+        "GRRgrrGRgr..GRgr.GRRgrrGRgr..GRgr.GRRgrrGRgr..GRgr.GRRgrrGRgr..GRgr.GRRgrrGRgr..GRgr.GRRgrrGRgr..GRgr.GRRgrrGRgr..GRgr.GRRgrrGRgr..GRgr.GRRgrrGRgr..GRgr.GRRgrrGRgr..GRgr.GRRgrrGRgr..GRgr.GRRgrrGRgr..GRgr.GRRgrrGRgr..GRgr.RRggr..GRg",
+        "........GrAgRaGrgRRGArga.GrAgRaGrgRRGArpgaGrAgRaGrgRRGArga.GrAgRaGrgRRGArpgaGrAgRaGrgRRGArga.GrAgRaGrgRRGArpgaGrAgRaGrgRRGArga.GrAgRaGrgRRGArpgaGrAgRaGrgRRGArga.GrAgRaGrgRRGArpgaGrAgRaGrgRRGArga.GrAgRaGrgRRGArpgaGrAgRaGrgrga.rAgRaG",
+        "............Grg..GRgGRgGRPRg.Grg..GRgGRgGPRg..Grg..GRgGRgGRPRg.Grg..GRgGRgGPRg..Grg..GRgGRgGRPRg.Grg..GRgGRgGPRg..Grg..GRgGRgGRPRg.Grg..GRgGRgGPRg..Grg..GRgGRgGRPRg.Grg..GRgGRgGPRg..Grg..GRgGRgGRPRg.Grg..GRgGRgGPRg..Grg..GRgGRg.Grg",
+        "...GRRgr.......GRgrrGRRgr.......GRgrrGRRgr.......GRgrrGRRgr.......GRgrrGRRgr.......GRgrrGRRgr.......GRgrrGRRgr.......GRgrrGRRgr.......GRgrrGRRgr.......GRgrrGRRgr.......GRgrrGRRgr.......GRgrrGRRgr.......GRgrrGRRgr.......GRgrrG......",
+        "...............GR..Appppp.agA.arGR..PPaAPPPPgA.arGR..Appppp.agA.arGR..PPaAPPPPgA.arGR..Appppp.agA.arGR..PPaAPPPPgA.arGR..Appppp.agA.arGR..PPaAPPPPgA.arGR..Appppp.agA.arGR..PPaAPPPPgA.arGR..Appppp.agA.arGR..PPaAPPPPgA.arGR..ApagA.ar",
+        "..........................AGARaagr.........AGARaagr.........AGARaagr.........AGARaagr.........AGARaagr.........AGARaagr.........AGARaagr.........AGARaagr.........AGARaagr.........AGARaagr.........AGARaagr.........AGARaagr....AGARaa"
+      ],
+      "ref": [
+        240,
+        236,
+        128,
+        151,
+        null,
+        20.0,
+        null
+      ],
+      "metrics": [
+        240,
+        231,
+        131,
+        984,
+        16,
+        20,
+        15
+      ],
+      "best": {
+        "metrics": {
+          "cost": 240,
+          "cycles": 231,
+          "area": 131,
+          "instructions": 984,
+          "height": 16,
+          "width*2": 20,
+          "minimum hexagon": 15,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 131
+        },
+        "game": {
+          "cost": 240,
+          "cycles": 231,
+          "area": 131,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              66,
+              [
+                1
+              ]
+            ],
+            [
+              100,
+              [
+                2
+              ]
+            ],
+            [
+              134,
+              [
+                3
+              ]
+            ],
+            [
+              168,
+              [
+                4
+              ]
+            ],
+            [
+              202,
+              [
+                5
+              ]
+            ],
+            [
+              231,
+              [
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "00439f7f9eaa56bf6823d2f6fb4da353d2a5f6a00b7e084a11c0d69893666c7c",
+          "legacy_cli": "ERROR: collision during motion phase on cycle 704 at (0, -3)"
+        },
+        "sha256": "761996577b54c106ce6927e797cb0a1425291740fa4996b713ac48e2848ba319",
+        "total": 602,
+        "improvement": 2,
+        "file": "P306_SUM_602.solution"
+      }
+    },
+    {
+      "id": "w3446276940",
+      "name": "Material Salvage",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/w3446276940/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/w3446276940/file",
+        "checked_utc": "2026-12-13T16:01:25.333955+00:00",
+        "record": {
+          "id": "140g-33i-78c-38a-7h-6.5w-5b-12r-38a-7h-6.5w-5b-TL",
+          "puzzle": {
+            "id": "w3446276940",
+            "displayName": "Material Salvage",
+            "group": {
+              "id": "TOURNAMENT_2025",
+              "displayName": "Tournament 2025",
+              "collection": {
+                "id": "COMMUNITY",
+                "displayName": "Community"
+              }
+            },
+            "type": "NORMAL",
+            "altIds": [
+              "OM2025_break_Material Salvage"
+            ]
+          },
+          "score": {
+            "cost": 140,
+            "instructions": 33,
+            "overlap": false,
+            "trackless": true,
+            "cycles": 78,
+            "area": 38,
+            "height": 7,
+            "width": 6.5,
+            "boundingHex": 5,
+            "looping": true,
+            "rate": 12.0,
+            "areaINF": {
+              "level": 0,
+              "value": 38.0
+            },
+            "heightINF": {
+              "level": 0,
+              "value": 7.0
+            },
+            "widthINF": {
+              "level": 0,
+              "value": 6.5
+            },
+            "boundingHexINF": {
+              "level": 0,
+              "value": 5.0
+            }
+          },
+          "smartFormattedScore": "140g/78c/38a/TL (g+c+a=256)",
+          "fullFormattedScore": "140g/78c/38a/33i/7h/6.5w/5b/TL@V 140g/12r/38a/33i/7h/6.5w/5b/T@∞",
+          "gif": "https://files.mors.technology/MATERIAL_SALVAGE/140g-78c-38a-33i-T-cd97ea48.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/5565748b/w3446276940/140g-33i-78c-38a-7h-6.5w-5b-12r-38a-7h-6.5w-5b-TL",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": null,
+          "author": null
+        }
+      },
+      "puzzle_sha256": "5c2f4e20fb8a8982a54b0de381b631ed0dc2f87e2dc71b8cb4f1ac285805b980",
+      "seed_sha256": "cd97ea489f60c042f95e7b4d873fa3fbc393ed6a6a9c17c865e0d42f94b5a58a",
+      "previous": 256,
+      "old_game": {
+        "cost": 140,
+        "cycles": 78,
+        "area": 38,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            18,
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            30,
+            [
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            42,
+            [
+              3,
+              3,
+              3,
+              3
+            ]
+          ],
+          [
+            54,
+            [
+              4,
+              4,
+              4,
+              4
+            ]
+          ],
+          [
+            66,
+            [
+              5,
+              5,
+              5,
+              5
+            ]
+          ],
+          [
+            78,
+            [
+              6,
+              6,
+              6,
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "564c561f9f7c0b861bc41329618ce7f98346a9ec53886fdb1a68a8396577df59",
+        "legacy_cli": "SUCCESS: 140/78/38/33"
+      },
+      "edits": [
+        [
+          "all",
+          74
+        ],
+        [
+          "skip",
+          1,
+          74
+        ]
+      ],
+      "rows": [
+        "GPR.R..RgrrrGPR.R..RgrrrGPR.R..RgrrrGPR.R..RgrrrGPR.R..RgrrrGPR.R..RgrrrGP.R",
+        "...GRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRgGRRg",
+        "........rrrr......rrrrrr......rrrrrr......rrrrrr......rrrrrr......rrrrrr....",
+        ".........GPPRgr......GPPRgr......GPPRgr......GPPRgr......GPPRgr......GPPRg.."
+      ],
+      "ref": [
+        140,
+        78,
+        38,
+        33,
+        7,
+        13.0,
+        5
+      ],
+      "metrics": [
+        140,
+        76,
+        38,
+        199,
+        7,
+        13,
+        5
+      ],
+      "best": {
+        "metrics": {
+          "cost": 140,
+          "cycles": 76,
+          "area": 38,
+          "instructions": 199,
+          "height": 7,
+          "width*2": 13,
+          "minimum hexagon": 5,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 0,
+          "cycle 5000 area": 38
+        },
+        "game": {
+          "cost": 140,
+          "cycles": 76,
+          "area": 38,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              18,
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              30,
+              [
+                2,
+                2,
+                2,
+                2
+              ]
+            ],
+            [
+              42,
+              [
+                3,
+                3,
+                3,
+                3
+              ]
+            ],
+            [
+              54,
+              [
+                4,
+                4,
+                4,
+                4
+              ]
+            ],
+            [
+              66,
+              [
+                5,
+                5,
+                5,
+                5
+              ]
+            ],
+            [
+              76,
+              [
+                6,
+                6,
+                6,
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "8d42b12a355000901b51dc521617f9a301f56fab4ef8735532d01224fa6606d2",
+          "legacy_cli": "SUCCESS: 140/76/38/199"
+        },
+        "sha256": "7d0de962ee6a28e20419831196937fe78e4ad568f0101ba382b58dad4b2fd956",
+        "total": 254,
+        "improvement": 2,
+        "file": "w3446276940_SUM_254.solution"
+      }
+    },
+    {
+      "id": "w3584639567",
+      "name": "Ravari's Road",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/w3584639567/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/w3584639567/file",
+        "checked_utc": "2026-12-13T16:01:25.976329+00:00",
+        "record": {
+          "id": "110g-92i-195c-15a-5h-4w-4b-32r-15a-5h-4w-4b-TL",
+          "puzzle": {
+            "id": "w3584639567",
+            "displayName": "Ravari's Road",
+            "group": {
+              "id": "WEEKLIES_2",
+              "displayName": "Best Of Weeklies 2",
+              "collection": {
+                "id": "COMMUNITY",
+                "displayName": "Community"
+              }
+            },
+            "type": "NORMAL",
+            "altIds": [
+              "Weeklies2025_RavarisRoad"
+            ]
+          },
+          "score": {
+            "cost": 110,
+            "instructions": 92,
+            "overlap": false,
+            "trackless": true,
+            "cycles": 195,
+            "area": 15,
+            "height": 5,
+            "width": 4.0,
+            "boundingHex": 4,
+            "looping": true,
+            "rate": 32.0,
+            "areaINF": {
+              "level": 0,
+              "value": 15.0
+            },
+            "heightINF": {
+              "level": 0,
+              "value": 5.0
+            },
+            "widthINF": {
+              "level": 0,
+              "value": 4.0
+            },
+            "boundingHexINF": {
+              "level": 0,
+              "value": 4.0
+            }
+          },
+          "smartFormattedScore": "110g/195c/15a/TL (g+c+a=320)",
+          "fullFormattedScore": "110g/195c/15a/92i/5h/4w/4b/TL@V 110g/32r/15a/92i/5h/4w/4b/T@∞",
+          "gif": "https://files.mors.technology/RAVARI_S_ROAD/110g-195c-15a-92i-T-840e28fe.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/5565748b/w3584639567/110g-92i-195c-15a-5h-4w-4b-32r-15a-5h-4w-4b-TL",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": null,
+          "author": null
+        }
+      },
+      "puzzle_sha256": "4d87d2a1524415b98bec6ff45cdab1e58b11fd99cf9199418a015ce19c42a779",
+      "seed_sha256": "840e28feb3fd4113590721244c8ea484bb97b020ff8c5769a957d17557538afb",
+      "previous": 320,
+      "old_game": {
+        "cost": 110,
+        "cycles": 195,
+        "area": 15,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            20,
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            27,
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            29,
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            33,
+            [
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            35,
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            52,
+            [
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            59,
+            [
+              1,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1
+            ]
+          ],
+          [
+            61,
+            [
+              1,
+              2,
+              2,
+              1,
+              1,
+              2,
+              1
+            ]
+          ],
+          [
+            65,
+            [
+              2,
+              2,
+              2,
+              1,
+              1,
+              2,
+              1
+            ]
+          ],
+          [
+            67,
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            84,
+            [
+              2,
+              2,
+              3,
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            91,
+            [
+              2,
+              2,
+              3,
+              2,
+              2,
+              3,
+              2
+            ]
+          ],
+          [
+            93,
+            [
+              2,
+              3,
+              3,
+              2,
+              2,
+              3,
+              2
+            ]
+          ],
+          [
+            97,
+            [
+              3,
+              3,
+              3,
+              2,
+              2,
+              3,
+              2
+            ]
+          ],
+          [
+            99,
+            [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          ],
+          [
+            116,
+            [
+              3,
+              3,
+              4,
+              3,
+              3,
+              3,
+              3
+            ]
+          ],
+          [
+            123,
+            [
+              3,
+              3,
+              4,
+              3,
+              3,
+              4,
+              3
+            ]
+          ],
+          [
+            125,
+            [
+              3,
+              4,
+              4,
+              3,
+              3,
+              4,
+              3
+            ]
+          ],
+          [
+            129,
+            [
+              4,
+              4,
+              4,
+              3,
+              3,
+              4,
+              3
+            ]
+          ],
+          [
+            131,
+            [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ]
+          ],
+          [
+            148,
+            [
+              4,
+              4,
+              5,
+              4,
+              4,
+              4,
+              4
+            ]
+          ],
+          [
+            155,
+            [
+              4,
+              4,
+              5,
+              4,
+              4,
+              5,
+              4
+            ]
+          ],
+          [
+            157,
+            [
+              4,
+              5,
+              5,
+              4,
+              4,
+              5,
+              4
+            ]
+          ],
+          [
+            161,
+            [
+              5,
+              5,
+              5,
+              4,
+              4,
+              5,
+              4
+            ]
+          ],
+          [
+            163,
+            [
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5
+            ]
+          ],
+          [
+            180,
+            [
+              5,
+              5,
+              6,
+              5,
+              5,
+              5,
+              5
+            ]
+          ],
+          [
+            187,
+            [
+              5,
+              5,
+              6,
+              5,
+              5,
+              6,
+              5
+            ]
+          ],
+          [
+            189,
+            [
+              5,
+              6,
+              6,
+              5,
+              5,
+              6,
+              5
+            ]
+          ],
+          [
+            193,
+            [
+              6,
+              6,
+              6,
+              5,
+              5,
+              6,
+              5
+            ]
+          ],
+          [
+            195,
+            [
+              6,
+              6,
+              6,
+              6,
+              6,
+              6,
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "150575be72c646466e88b3fe929d71a284a3700581fb9c6820b39ad33b7eb2c6",
+        "legacy_cli": "SUCCESS: 110/195/15/92"
+      },
+      "edits": [
+        [
+          "skip",
+          2,
+          191
+        ],
+        [
+          "skip",
+          2,
+          191
+        ]
+      ],
+      "rows": [
+        "GrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRGrgRG",
+        "..GRgrGRgrGRgrGRgrGRgrGRgrGRgrGrgRGRgrGRgrGRgrGRgrGRgrGRgrGRgrGrgRGRgrGRgrGRgrGRgrGRgrGRgrGRgrGrgRGRgrGRgrGRgrGRgrGRgrGRgrGRgrGrgRGRgrGRgrGRgrGRgrGRgrGRgrGRgrGrgRGRgrGRgrGRgrGRgrGRgrGRgrGRgrGrg",
+        "GRg........GRgGRg....GRgGRg..GRgGRg........GRgGRg....GRgGRg..GRgGRg........GRgGRg....GRgGRg..GRgGRg........GRgGRg....GRgGRg..GRgGRg........GRgGRg....GRgGRg..GRgGRg........GRgGRg....GRgGRg..GRRg",
+        ".................GRgrr....GrgRR..................GRgrr....GrgRR..................GRgrr....GrgRR..................GRgrr....GrgRR..................GRgrr....GrgRR..................GRgrr....GrgRR.."
+      ],
+      "ref": [
+        110,
+        195,
+        15,
+        92,
+        5,
+        8.0,
+        4
+      ],
+      "metrics": [
+        110,
+        193,
+        15,
+        553,
+        5,
+        8,
+        4
+      ],
+      "best": {
+        "metrics": {
+          "cost": 110,
+          "cycles": 193,
+          "area": 15,
+          "instructions": 553,
+          "height": 5,
+          "width*2": 8,
+          "minimum hexagon": 4,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 0,
+          "cycle 5000 area": 15
+        },
+        "game": {
+          "cost": 110,
+          "cycles": 193,
+          "area": 15,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              20,
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              27,
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0
+              ]
+            ],
+            [
+              29,
+              [
+                0,
+                1,
+                1,
+                0,
+                0,
+                1,
+                0
+              ]
+            ],
+            [
+              33,
+              [
+                1,
+                1,
+                1,
+                0,
+                0,
+                1,
+                0
+              ]
+            ],
+            [
+              35,
+              [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              52,
+              [
+                1,
+                1,
+                2,
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              59,
+              [
+                1,
+                1,
+                2,
+                1,
+                1,
+                2,
+                1
+              ]
+            ],
+            [
+              61,
+              [
+                1,
+                2,
+                2,
+                1,
+                1,
+                2,
+                1
+              ]
+            ],
+            [
+              65,
+              [
+                2,
+                2,
+                2,
+                1,
+                1,
+                2,
+                1
+              ]
+            ],
+            [
+              67,
+              [
+                2,
+                2,
+                2,
+                2,
+                2,
+                2,
+                2
+              ]
+            ],
+            [
+              84,
+              [
+                2,
+                2,
+                3,
+                2,
+                2,
+                2,
+                2
+              ]
+            ],
+            [
+              91,
+              [
+                2,
+                2,
+                3,
+                2,
+                2,
+                3,
+                2
+              ]
+            ],
+            [
+              93,
+              [
+                2,
+                3,
+                3,
+                2,
+                2,
+                3,
+                2
+              ]
+            ],
+            [
+              97,
+              [
+                3,
+                3,
+                3,
+                2,
+                2,
+                3,
+                2
+              ]
+            ],
+            [
+              99,
+              [
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3
+              ]
+            ],
+            [
+              116,
+              [
+                3,
+                3,
+                4,
+                3,
+                3,
+                3,
+                3
+              ]
+            ],
+            [
+              123,
+              [
+                3,
+                3,
+                4,
+                3,
+                3,
+                4,
+                3
+              ]
+            ],
+            [
+              125,
+              [
+                3,
+                4,
+                4,
+                3,
+                3,
+                4,
+                3
+              ]
+            ],
+            [
+              129,
+              [
+                4,
+                4,
+                4,
+                3,
+                3,
+                4,
+                3
+              ]
+            ],
+            [
+              131,
+              [
+                4,
+                4,
+                4,
+                4,
+                4,
+                4,
+                4
+              ]
+            ],
+            [
+              148,
+              [
+                4,
+                4,
+                5,
+                4,
+                4,
+                4,
+                4
+              ]
+            ],
+            [
+              155,
+              [
+                4,
+                4,
+                5,
+                4,
+                4,
+                5,
+                4
+              ]
+            ],
+            [
+              157,
+              [
+                4,
+                5,
+                5,
+                4,
+                4,
+                5,
+                4
+              ]
+            ],
+            [
+              161,
+              [
+                5,
+                5,
+                5,
+                4,
+                4,
+                5,
+                4
+              ]
+            ],
+            [
+              163,
+              [
+                5,
+                5,
+                5,
+                5,
+                5,
+                5,
+                5
+              ]
+            ],
+            [
+              180,
+              [
+                5,
+                5,
+                6,
+                5,
+                5,
+                5,
+                5
+              ]
+            ],
+            [
+              187,
+              [
+                5,
+                5,
+                6,
+                5,
+                5,
+                6,
+                5
+              ]
+            ],
+            [
+              189,
+              [
+                5,
+                6,
+                6,
+                5,
+                5,
+                6,
+                5
+              ]
+            ],
+            [
+              193,
+              [
+                6,
+                6,
+                6,
+                6,
+                6,
+                6,
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "f60bb4958736b27c5242b4bfb387648dda4b38256b2f301f13d0f43ffd620381",
+          "legacy_cli": "SUCCESS: 110/193/15/553"
+        },
+        "sha256": "0a740fab0a05082d10b9f8db8516634def1cb9f5810e9ab39188384a911a9d62",
+        "total": 318,
+        "improvement": 2,
+        "file": "w3584639567_SUM_318.solution"
+      }
+    },
+    {
+      "id": "P220",
+      "name": "Experimental Catalyst",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P220/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P220/file",
+        "checked_utc": "2026-12-13T16:01:23.217498+00:00",
+        "record": {
+          "id": "260g-80i-150c-85a-9h-9.5w-8b-24r-85a-9h-9.5w-8b-L",
+          "puzzle": {
+            "id": "P220",
+            "displayName": "Experimental Catalyst",
+            "group": {
+              "id": "DRM_CHAPTER_3",
+              "displayName": "DRM Chapter III",
+              "collection": {
+                "id": "DRM",
+                "displayName": "De Re Metallica"
+              }
+            },
+            "type": "NORMAL"
+          },
+          "score": {
+            "cost": 260,
+            "instructions": 80,
+            "overlap": false,
+            "trackless": false,
+            "cycles": 150,
+            "area": 85,
+            "height": 9,
+            "width": 9.5,
+            "boundingHex": 8,
+            "looping": true,
+            "rate": 24.0,
+            "areaINF": {
+              "level": 0,
+              "value": 85.0
+            },
+            "heightINF": {
+              "level": 0,
+              "value": 9.0
+            },
+            "widthINF": {
+              "level": 0,
+              "value": 9.5
+            },
+            "boundingHexINF": {
+              "level": 0,
+              "value": 8.0
+            }
+          },
+          "smartFormattedScore": "260g/150c/85a/L (g+c+a=495)",
+          "fullFormattedScore": "260g/150c/85a/80i/9h/9.5w/8b/L@V 260g/24r/85a/80i/9h/9.5w/8b@∞",
+          "gif": "https://files.mors.technology/EXPERIMENTAL_CATALYST/260g-150c-85a-80i-28ab1599.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/5565748b/P220/260g-80i-150c-85a-9h-9.5w-8b-24r-85a-9h-9.5w-8b-L",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": null,
+          "author": null
+        }
+      },
+      "puzzle_sha256": "11928dd293b6c42adeba859afb365e05c88d2fa4778531c0ee13c63c158415f2",
+      "seed_sha256": "28ab159998b98e6ef8e55fe9d9915bc63f2f0f47d56d97cb01c1dd9d3dc25559",
+      "previous": 495,
+      "old_game": {
+        "cost": 260,
+        "cycles": 150,
+        "area": 85,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            30,
+            [
+              1
+            ]
+          ],
+          [
+            54,
+            [
+              2
+            ]
+          ],
+          [
+            78,
+            [
+              3
+            ]
+          ],
+          [
+            102,
+            [
+              4
+            ]
+          ],
+          [
+            126,
+            [
+              5
+            ]
+          ],
+          [
+            150,
+            [
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "ec027ce7550723f0512f757eef5bc4a6b2f37bc8513fbd2af9864006727edc73",
+        "legacy_cli": "ERROR: collision during motion phase on cycle 10 at (0, -4)"
+      },
+      "edits": [
+        [
+          "one",
+          1,
+          1,
+          3
+        ]
+      ],
+      "rows": [
+        "GrgGrg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Grg.Gr",
+        ".GAR.Pgra................GAR.Pgra................GAR.Pgra................GAR.Pgra................GAR.Pgra................GAR.Pgra................GAR.",
+        "...GRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGRgrGR",
+        "........GPrR.rPR.PrR.rPR.PrrgRR.GPrR.rPR.PrR.rPR.PrrgRR.GPrR.rPR.PrR.rPR.PrrgRR.GPrR.rPR.PrR.rPR.PrrgRR.GPrR.rPR.PrR.rPR.PrrgRR.GPrR.rPR.PrR.rPR.Prrg",
+        "..r..r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...r...",
+        ".............R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R...R..."
+      ],
+      "ref": [
+        260,
+        150,
+        85,
+        80,
+        9,
+        19.0,
+        8
+      ],
+      "metrics": [
+        260,
+        149,
+        85,
+        487,
+        9,
+        19,
+        8
+      ],
+      "best": {
+        "metrics": {
+          "cost": 260,
+          "cycles": 149,
+          "area": 85,
+          "instructions": 487,
+          "height": 9,
+          "width*2": 19,
+          "minimum hexagon": 8,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 85
+        },
+        "game": {
+          "cost": 260,
+          "cycles": 149,
+          "area": 85,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              29,
+              [
+                1
+              ]
+            ],
+            [
+              53,
+              [
+                2
+              ]
+            ],
+            [
+              77,
+              [
+                3
+              ]
+            ],
+            [
+              101,
+              [
+                4
+              ]
+            ],
+            [
+              125,
+              [
+                5
+              ]
+            ],
+            [
+              149,
+              [
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "9c14f1a3b52d34cc7c35886b1c0f4e0b14ff70711be8628ab5c5ab32cebf8a5a",
+          "legacy_cli": "ERROR: collision during motion phase on cycle 9 at (0, -4)"
+        },
+        "sha256": "248dac99c106f1180f774c5e41b1ad53fe37235e36ef3f1d994485e594b461eb",
+        "total": 494,
+        "improvement": 1,
+        "file": "P220_SUM_494.solution"
+      }
+    },
+    {
+      "id": "P271",
+      "name": "High Explosive",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P271/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P271/file",
+        "checked_utc": "2026-12-13T16:01:23.912254+00:00",
+        "record": {
+          "id": "140g-75i-155c-46a-6h-7w-7b-24r-46a-6h-7w-7b-TL",
+          "puzzle": {
+            "id": "P271",
+            "displayName": "High Explosive",
+            "group": {
+              "id": "JOURNAL_CVIII_IV",
+              "displayName": "CVIII Issue IV",
+              "collection": {
+                "id": "JOURNAL_CVIII",
+                "displayName": "Journal CVIII"
+              }
+            },
+            "type": "NORMAL"
+          },
+          "score": {
+            "cost": 140,
+            "instructions": 75,
+            "overlap": false,
+            "trackless": true,
+            "cycles": 155,
+            "area": 46,
+            "height": 6,
+            "width": 7.0,
+            "boundingHex": 7,
+            "looping": true,
+            "rate": 24.0,
+            "areaINF": {
+              "level": 0,
+              "value": 46.0
+            },
+            "heightINF": {
+              "level": 0,
+              "value": 6.0
+            },
+            "widthINF": {
+              "level": 0,
+              "value": 7.0
+            },
+            "boundingHexINF": {
+              "level": 0,
+              "value": 7.0
+            }
+          },
+          "smartFormattedScore": "140g/155c/46a/TL (g+c+a=341)",
+          "fullFormattedScore": "140g/155c/46a/75i/6h/7w/7b/TL@V 140g/24r/46a/75i/6h/7w/7b/T@∞",
+          "gif": "https://files.mors.technology/HIGH_EXPLOSIVE/140g-155c-46a-75i-T-123023f1.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/cd64a8a2/P271/140g-75i-155c-46a-6h-7w-7b-24r-46a-6h-7w-7b-TL",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": "2026-12-08T14:37:06.720568599Z",
+          "author": null
+        }
+      },
+      "puzzle_sha256": "64dd8129765286fae2d0b14df816bcb925f01ca8fa6fe055475c9034231b5231",
+      "seed_sha256": "123023f19e8aecb196cadbcc172cfa4bf7f796d77ae62a4272f9c7f2d5e91725",
+      "previous": 341,
+      "old_game": {
+        "cost": 140,
+        "cycles": 155,
+        "area": 46,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            35,
+            [
+              1
+            ]
+          ],
+          [
+            59,
+            [
+              2
+            ]
+          ],
+          [
+            83,
+            [
+              3
+            ]
+          ],
+          [
+            107,
+            [
+              4
+            ]
+          ],
+          [
+            131,
+            [
+              5
+            ]
+          ],
+          [
+            155,
+            [
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "d9b018311c4be13861e8aa29ced55f0642eb3fc5bf8e0c648c1853023abbdbcd",
+        "legacy_cli": "SUCCESS: 140/155/46/75"
+      },
+      "edits": [
+        [
+          "start",
+          1,
+          1,
+          [
+            "keep",
+            1
+          ]
+        ]
+      ],
+      "rows": [
+        "GRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPpgrGRPp",
+        "Grg.Gprg..Gprg..Gprg...Gprg.Gprg..Gprg..Gprg...Gprg.Gprg..Gprg..Gprg...Gprg.Gprg..Gprg..Gprg...Gprg.Gprg..Gprg..Gprg...Gprg.Gprg..Gprg..Gprg...Gprg.Gprg..",
+        ".............GrPPPgR......GrpppgR....GrPPPgR......GrpppgR....GrPPPgR......GrpppgR....GrPPPgR......GrpppgR....GrPPPgR......GrpppgR....GrPPPgR......GrpppgR.",
+        "..............GrrrrrgrGrrrgrGPPrpgr...GrrrrrgrGrrrgrGPPrpgr...GrrrrrgrGrrrgrGPPrpgr...GrrrrrgrGrrrgrGPPrpgr...GrrrrrgrGrrrgrGPPrpgr...GrrrrrgrGrrrgrGPPrpg"
+      ],
+      "ref": [
+        140,
+        155,
+        46,
+        75,
+        6,
+        14.0,
+        7
+      ],
+      "metrics": [
+        140,
+        154,
+        46,
+        466,
+        6,
+        14,
+        7
+      ],
+      "best": {
+        "metrics": {
+          "cost": 140,
+          "cycles": 154,
+          "area": 46,
+          "instructions": 466,
+          "height": 6,
+          "width*2": 14,
+          "minimum hexagon": 7,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 0,
+          "cycle 5000 area": 46
+        },
+        "game": {
+          "cost": 140,
+          "cycles": 154,
+          "area": 46,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              34,
+              [
+                1
+              ]
+            ],
+            [
+              58,
+              [
+                2
+              ]
+            ],
+            [
+              82,
+              [
+                3
+              ]
+            ],
+            [
+              106,
+              [
+                4
+              ]
+            ],
+            [
+              130,
+              [
+                5
+              ]
+            ],
+            [
+              154,
+              [
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "141760e49660ab2b7cdeaba2faaaf418ab8d07c03bdbc0c57e136ebed3815081",
+          "legacy_cli": "SUCCESS: 140/154/46/466"
+        },
+        "sha256": "ec99aef236c62a101586d4b06ac3b93dad512e51263fb1ced80971a9e3c2be9f",
+        "total": 340,
+        "improvement": 1,
+        "file": "P271_SUM_340.solution"
+      }
+    },
+    {
+      "id": "P284",
+      "name": "Via Media",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P284/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P284/file",
+        "checked_utc": "2026-12-13T16:01:23.932675+00:00",
+        "record": {
+          "id": "170g-73i-150c-46a-6h-8w-10b-25r-2a1-6h-1w1-1b1-L",
+          "puzzle": {
+            "id": "P284",
+            "displayName": "Via Media",
+            "group": {
+              "id": "JOURNAL_CVIII_VI",
+              "displayName": "CVIII Issue VI",
+              "collection": {
+                "id": "JOURNAL_CVIII",
+                "displayName": "Journal CVIII"
+              }
+            },
+            "type": "NORMAL"
+          },
+          "score": {
+            "cost": 170,
+            "instructions": 73,
+            "overlap": false,
+            "trackless": false,
+            "cycles": 150,
+            "area": 46,
+            "height": 6,
+            "width": 8.0,
+            "boundingHex": 10,
+            "looping": true,
+            "rate": 25.0,
+            "areaINF": {
+              "level": 1,
+              "value": 2.0
+            },
+            "heightINF": {
+              "level": 0,
+              "value": 6.0
+            },
+            "widthINF": {
+              "level": 1,
+              "value": 1.0
+            },
+            "boundingHexINF": {
+              "level": 1,
+              "value": 1.0
+            }
+          },
+          "smartFormattedScore": "170g/150c/46a/L (g+c+a=366)",
+          "fullFormattedScore": "170g/150c/46a/73i/6h/8w/10b/L@V 170g/25r/2a'/73i/6h/1w'/1b'@∞",
+          "gif": "https://files.mors.technology/VIA_MEDIA/170g-150c-46a-73i-aa379904.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/5565748b/P284/170g-73i-150c-46a-6h-8w-10b-25r-2a1-6h-1w1-1b1-L",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": null,
+          "author": null
+        }
+      },
+      "puzzle_sha256": "8594629ff645564cde70dca0583e24bec5a56068738c3976854d6a0c30b8e487",
+      "seed_sha256": "aa379904259dd9b4998c5a6984a11a306d2db9096447c32fa712b032b257cd0c",
+      "previous": 366,
+      "old_game": {
+        "cost": 170,
+        "cycles": 150,
+        "area": 46,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            25,
+            [
+              1
+            ]
+          ],
+          [
+            50,
+            [
+              2
+            ]
+          ],
+          [
+            75,
+            [
+              3
+            ]
+          ],
+          [
+            100,
+            [
+              4
+            ]
+          ],
+          [
+            125,
+            [
+              5
+            ]
+          ],
+          [
+            150,
+            [
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "100c6b173b8e69eb43e8e9b1331f8c9b2a49038a39aa9ffcae1352a27ac0f32a",
+        "legacy_cli": "ERROR: collision during motion phase on cycle 49 at (10, -3)"
+      },
+      "edits": [
+        [
+          "swap",
+          2,
+          142
+        ]
+      ],
+      "rows": [
+        "GRPPPPpPPp.P..PpPPp..pgr.GRPPPPpPPp.P..PpPPp..pgr.GRPPPPpPPp.P..PpPPp..pgr.GRPPPPpPPp.P..PpPPp..pgr.GRPPPPpPPp.P..PpPPp..pgr.GRPPPPpPPp.P..PpPPp..pgr.",
+        "......Gr.gGrgGrgGrgGrg.........Gr.gGrgGrgGrgGrg.........Gr.gGrgGrgGrgGrg.........Gr.gGrgGrgGrgGrg.........Gr.gGrgGrgGrgGrg.........Gr.gGrgGrgGrgGrg...",
+        ".......GrAgaRG.rAgaRGARgar......GrAgaRG.rAgaRGARgar......GrAgaRG.rAgaRGARgar......GrAgaRG.rAgaRGARgar......GrAgaRG.rAgaRGARgar......GrAgaRG.rgAaRGARga",
+        "..GpgGpgGpg.GpgGpgR...GRgrrGpgGpgGpg.GpgGpgR...GRgrrGpgGpgGpg.GpgGpgR...GRgrrGpgGpgGpg.GpgGpgR...GRgrrGpgGpgGpg.GpgGpgR...GRgrrGpgGpgGpg.GpgGpgR...GRg"
+      ],
+      "ref": [
+        170,
+        150,
+        46,
+        73,
+        6,
+        16.0,
+        10
+      ],
+      "metrics": [
+        170,
+        150,
+        45,
+        435,
+        6,
+        15,
+        9
+      ],
+      "best": {
+        "metrics": {
+          "cost": 170,
+          "cycles": 150,
+          "area": 45,
+          "instructions": 435,
+          "height": 6,
+          "width*2": 15,
+          "minimum hexagon": 9,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 45
+        },
+        "game": {
+          "cost": 170,
+          "cycles": 150,
+          "area": 45,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              25,
+              [
+                1
+              ]
+            ],
+            [
+              50,
+              [
+                2
+              ]
+            ],
+            [
+              75,
+              [
+                3
+              ]
+            ],
+            [
+              100,
+              [
+                4
+              ]
+            ],
+            [
+              125,
+              [
+                5
+              ]
+            ],
+            [
+              150,
+              [
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "4907ea2fa38ab5acb156c268267ec5ef5788fec195b064bf6b3c1f6402de0747",
+          "legacy_cli": "ERROR: collision during motion phase on cycle 49 at (10, -3)"
+        },
+        "sha256": "2f6ab3d6d6b615d372a65094fba1a35e245b6077bf434ffbfc53c4a0072e8831",
+        "total": 365,
+        "improvement": 1,
+        "file": "P284_SUM_365.solution"
+      }
+    },
+    {
+      "id": "P287",
+      "name": "Leavening Agent",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P287/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P287/file",
+        "checked_utc": "2026-12-13T16:01:22.369800+00:00",
+        "record": {
+          "id": "170g-578i-135c-46a-8h-7.5w-6b-T",
+          "puzzle": {
+            "id": "P287",
+            "displayName": "Leavening Agent",
+            "group": {
+              "id": "JOURNAL_CVIII_VII",
+              "displayName": "CVIII Issue VII",
+              "collection": {
+                "id": "JOURNAL_CVIII",
+                "displayName": "Journal CVIII"
+              }
+            },
+            "type": "NORMAL"
+          },
+          "score": {
+            "cost": 170,
+            "instructions": 578,
+            "overlap": false,
+            "trackless": true,
+            "cycles": 135,
+            "area": 46,
+            "height": 8,
+            "width": 7.5,
+            "boundingHex": 6,
+            "looping": false,
+            "rate": null,
+            "areaINF": null,
+            "heightINF": null,
+            "widthINF": null,
+            "boundingHexINF": null
+          },
+          "smartFormattedScore": "170g/135c/46a/T (g+c+a=351)",
+          "fullFormattedScore": "170g/135c/46a/578i/8h/7.5w/6b/T",
+          "gif": "https://files.mors.technology/LEAVENING_AGENT/170g-135c-46a-578i-T-77a8049f.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/5565748b/P287/170g-578i-135c-46a-8h-7.5w-6b-T",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": null,
+          "author": null
+        }
+      },
+      "puzzle_sha256": "6babfa4b826425b5c661ff31968badf4d448fff6f8ef11416f43b5303ec4eb41",
+      "seed_sha256": "77a8049fad1a4b427a1dbf2a254c0a904bd172790d3811ffa2b94a02adf6726d",
+      "previous": 351,
+      "old_game": {
+        "cost": 170,
+        "cycles": 135,
+        "area": 46,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            23,
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            32,
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            44,
+            [
+              2,
+              2,
+              1,
+              1
+            ]
+          ],
+          [
+            53,
+            [
+              2,
+              2,
+              2,
+              2
+            ]
+          ],
+          [
+            65,
+            [
+              3,
+              3,
+              2,
+              2
+            ]
+          ],
+          [
+            74,
+            [
+              3,
+              3,
+              3,
+              3
+            ]
+          ],
+          [
+            86,
+            [
+              4,
+              4,
+              3,
+              3
+            ]
+          ],
+          [
+            95,
+            [
+              4,
+              4,
+              4,
+              4
+            ]
+          ],
+          [
+            107,
+            [
+              5,
+              5,
+              4,
+              4
+            ]
+          ],
+          [
+            116,
+            [
+              5,
+              5,
+              5,
+              5
+            ]
+          ],
+          [
+            128,
+            [
+              6,
+              6,
+              5,
+              5
+            ]
+          ],
+          [
+            135,
+            [
+              6,
+              6,
+              6,
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "8eba20dccae1ce8a7b88ff785b1c5f175c9544ac57defb56897aeb6700d956be",
+        "legacy_cli": "SUCCESS: 170/135/46/578"
+      },
+      "edits": [
+        [
+          "two",
+          1,
+          0,
+          0,
+          8,
+          2,
+          8
+        ]
+      ],
+      "rows": [
+        "..GRPgGR.g..GR.gGRpgGR..PgGR..g..GR.gGRpgGR..PgGR..g..GR.gGRpgGR..PgGR..g..GR.gGRpgGR..PgGR..g..GR.gGRpgGR..PgGR..g..GR.gGRpgGR..PgGRg",
+        ".......GrgGrPgGprg.GrgGrgGrgGrgGrPgGprg.GrgGrgGrgGrgGrPgGprg.GrgGrgGrgGrgGrPgGprg.GrgGrgGrgGrgGrPgGprg.GrgGrgGrgGrgGrPgGprg.GrgGrgGrgG",
+        "GrgRGrgRGrgR..GrgRGrgR..GrgR.GrgR..GrgRGrgR..GrgR.GrgR..GrgRGrgR..GrgR.GrgR..GrgRGrgR..GrgR.GrgR..GrgRGrgR..GrgR.GrgR..GrgRGrgR..GrgR.",
+        "......GRgr..GRgrGRgrGRgr...GRgr..GRgrGRgrGRgr...GRgr..GRgrGRgrGRgr...GRgr..GRgrGRgrGRgr...GRgr..GRgrGRgrGRgr...GRgr..GRgrGRgrGRgr...GR",
+        "...........GRgrGRgr.............GRgrGRgr.............GRgrGRgr.............GRgrGRgr.............GRgrGRgr.............GRgrGRgr.........."
+      ],
+      "ref": [
+        170,
+        135,
+        46,
+        578,
+        8,
+        15.0,
+        6
+      ],
+      "metrics": [
+        170,
+        134,
+        46,
+        462,
+        8,
+        15,
+        6
+      ],
+      "best": {
+        "metrics": {
+          "cost": 170,
+          "cycles": 134,
+          "area": 46,
+          "instructions": 462,
+          "height": 8,
+          "width*2": 15,
+          "minimum hexagon": 6,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 0,
+          "cycle 5000 area": 46
+        },
+        "game": {
+          "cost": 170,
+          "cycles": 134,
+          "area": 46,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              22,
+              [
+                1,
+                1,
+                0,
+                0
+              ]
+            ],
+            [
+              31,
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              43,
+              [
+                2,
+                2,
+                1,
+                1
+              ]
+            ],
+            [
+              52,
+              [
+                2,
+                2,
+                2,
+                2
+              ]
+            ],
+            [
+              64,
+              [
+                3,
+                3,
+                2,
+                2
+              ]
+            ],
+            [
+              73,
+              [
+                3,
+                3,
+                3,
+                3
+              ]
+            ],
+            [
+              85,
+              [
+                4,
+                4,
+                3,
+                3
+              ]
+            ],
+            [
+              94,
+              [
+                4,
+                4,
+                4,
+                4
+              ]
+            ],
+            [
+              106,
+              [
+                5,
+                5,
+                4,
+                4
+              ]
+            ],
+            [
+              115,
+              [
+                5,
+                5,
+                5,
+                5
+              ]
+            ],
+            [
+              127,
+              [
+                6,
+                6,
+                5,
+                5
+              ]
+            ],
+            [
+              134,
+              [
+                6,
+                6,
+                6,
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "5980c980032bfc918cc0b460826603751e3c43483bf253e91f1defe10cf6b09b",
+          "legacy_cli": "SUCCESS: 170/134/46/462"
+        },
+        "sha256": "da2cf354e18e686b1bb0de321ad757d237aa57f31d8bf7720815080a3b95e6a9",
+        "total": 350,
+        "improvement": 1,
+        "file": "P287_SUM_350.solution"
+      }
+    },
+    {
+      "id": "P294",
+      "name": "Storm-Sensing Potion",
+      "comparison": {
+        "record_url": "https://zlbb.faendir.com/om/puzzle/P294/category/SUM/record",
+        "puzzle_url": "https://zlbb.faendir.com/om/puzzle/P294/file",
+        "checked_utc": "2026-12-13T16:01:24.597625+00:00",
+        "record": {
+          "id": "335g-279i-289c-86a-12h-12w-8b-44r-86a-12h-12w-8b-L",
+          "puzzle": {
+            "id": "P294",
+            "displayName": "Storm-Sensing Potion",
+            "group": {
+              "id": "JOURNAL_CVIII_VIII",
+              "displayName": "CVIII Issue VIII",
+              "collection": {
+                "id": "JOURNAL_CVIII",
+                "displayName": "Journal CVIII"
+              }
+            },
+            "type": "NORMAL"
+          },
+          "score": {
+            "cost": 335,
+            "instructions": 279,
+            "overlap": false,
+            "trackless": false,
+            "cycles": 289,
+            "area": 86,
+            "height": 12,
+            "width": 12.0,
+            "boundingHex": 8,
+            "looping": true,
+            "rate": 44.0,
+            "areaINF": {
+              "level": 0,
+              "value": 86.0
+            },
+            "heightINF": {
+              "level": 0,
+              "value": 12.0
+            },
+            "widthINF": {
+              "level": 0,
+              "value": 12.0
+            },
+            "boundingHexINF": {
+              "level": 0,
+              "value": 8.0
+            }
+          },
+          "smartFormattedScore": "335g/289c/86a/L (g+c+a=710)",
+          "fullFormattedScore": "335g/289c/86a/279i/12h/12w/8b/L@V 335g/44r/86a/279i/12h/12w/8b@∞",
+          "gif": "https://files.mors.technology/STORM_SENSING_POTION/335g-289c-86a-279i-e91bea97.mp4",
+          "solution": "https://zlbb.faendir.com/l/om/5565748b/P294/335g-279i-289c-86a-12h-12w-8b-44r-86a-12h-12w-8b-L",
+          "categoryIds": [
+            "SUM"
+          ],
+          "smartFormattedCategories": "Sum",
+          "comment": null,
+          "lastModified": null,
+          "author": null
+        }
+      },
+      "puzzle_sha256": "8d7b9be25b75bdcbd36414a06196ebe6f73e7a25d304ea70b650c274171a0334",
+      "seed_sha256": "e91bea97cd2b2d909fa4175ab38f3181d74a0bd9c44500d91823344e8224f899",
+      "previous": 710,
+      "old_game": {
+        "cost": 335,
+        "cycles": 289,
+        "area": 86,
+        "completed": true,
+        "failures": [],
+        "events": [
+          [
+            0,
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            58,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            69,
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            102,
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            113,
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            146,
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            157,
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            190,
+            [
+              4,
+              3
+            ]
+          ],
+          [
+            201,
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            234,
+            [
+              5,
+              4
+            ]
+          ],
+          [
+            245,
+            [
+              5,
+              5
+            ]
+          ],
+          [
+            278,
+            [
+              6,
+              5
+            ]
+          ],
+          [
+            289,
+            [
+              6,
+              6
+            ]
+          ]
+        ],
+        "trace_sha256": "05acba5c790dfa538006671ea72389cbfdb5b7b0edc1f51ce4517ec1e62320d4",
+        "legacy_cli": "SUCCESS: 335/289/86/279"
+      },
+      "edits": [
+        [
+          "start",
+          1,
+          0,
+          [
+            "keep",
+            3
+          ]
+        ]
+      ],
+      "rows": [
+        "GrgGrg.Grg.Grrg.G.rg.Grg.Grrg.G.rg.Grg.Grg.Grg.Grg.Grg.Grrg.G.rg.Grg.Grrg.G.rg.Grg.Grg.Grg.Grg.Grg.Grrg.G.rg.Grg.Grrg.G.rg.Grg.Grg.Grg.Grg.Grg.Grrg.G.rg.Grg.Grrg.G.rg.Grg.Grg.Grg.Grg.Grg.Grrg.G.rg.Grg.Grrg.G.rg.Grg.Grg.Grg.Grg.Grg.Grrg.G.rg.Grg.Grrg.G.rg.Grg.Grg.Grg.Grg.Grg.Grrg.G.rg.Grg",
+        ".......GrgRRa..GAr..rgR..GagRGAr.rgR...GagAGrgRGagAGrgRRa..GAr..rgR..GagRGAr.rgR...GagAGrgRGagAGrgRRa..GAr..rgR..GagRGAr.rgR...GagAGrgRGagAGrgRRa..GAr..rgR..GagRGAr.rgR...GagAGrgRGagAGrgRRa..GAr..rgR..GagRGAr.rgR...GagAGrgRGagAGrgRRa..GAr..rgR..GagRGAr.rgR...GagAGrgRGagAGrgRRa..GAr..rgR.",
+        ".GrgRGrgRGrrgRR........GrgR..........GrgRGrgRGrgRGrgRGrrgRR........GrgR..........GrgRGrgRGrgRGrgRGrrgRR........GrgR..........GrgRGrgRGrgRGrgRGrrgRR........GrgR..........GrgRGrgRGrgRGrgRGrrgRR........GrgR..........GrgRGrgRGrgRGrgRGrrgRR........GrgR..........GrgRGrgRGrgRGrgRGrrgRR........G",
+        "...GRgrGRgrGRgr..GRgrGRgrGRgr..GRgrGRgrGRgrGRgrGRgrGRgrGRgr..GRgrGRgrGRgr..GRgrGRgrGRgrGRgrGRgrGRgrGRgr..GRgrGRgrGRgr..GRgrGRgrGRgrGRgrGRgrGRgrGRgr..GRgrGRgrGRgr..GRgrGRgrGRgrGRgrGRgrGRgrGRgr..GRgrGRgrGRgr..GRgrGRgrGRgrGRgrGRgrGRgrGRgr..GRgrGRgrGRgr..GRgrGRgrGRgrGRgrGRgrGRgrGRgr..GRgrGRg",
+        "...................GRRp.RgrrrGR...RpRgrrrGRRp.RgrrrGR...RpRgrrrGRRp.RgrrrGR...RpRgrrrGRRp.RgrrrGR...RpRgrrrGRRp.RgrrrGR...RpRgrrrGRRp.RgrrrGR...RpRgrrrGRRp.RgrrrGR...RpRgrrrGRRp.RgrrrGR...RpRgrrrGRRp.RgrrrGR...RpRgrrrGRRp.RgrrrGR...RpRgrrrGRRp.RgrrrGR...RpRgrrrGRRp.RgrrrGR...RpRgrrrGRRp.",
+        "............GRRgrrGRagaGAgrA......GRRgrrGRagaGAgrA......GRRgrrGRagaGAgrA......GRRgrrGRagaGAgrA......GRRgrrGRagaGAgrA......GRRgrrGRagaGAgrA......GRRgrrGRagaGAgrA......GRRgrrGRagaGAgrA......GRRgrrGRagaGAgrA......GRRgrrGRagaGAgrA......GRRgrrGRagaGAgrA......GRRgrrGRagaGAgrA......GRRgrrGRagaG",
+        ".................GRgRRGrgrrGRgrrrGrrgrrGRgRRGrgrrGRgrrrGrrgrrGRgRRGrgrrGRgrrrGrrgrrGRgRRGrgrrGRgrrrGrrgrrGRgRRGrgrrGRgrrrGrrgrrGRgRRGrgrrGRgrrrGrrgrrGRgRRGrgrrGRgrrrGrrgrrGRgRRGrgrrGRgrrrGrrgrrGRgRRGrgrrGRgrrrGrrgrrGRgRRGrgrrGRgrrrGrrgrrGRgRRGrgrrGRgrrrGrrgrrGRgRRGrgrrGRgrrrGrrgrrGRgRRGr",
+        ".............................GPePeRRgrrE..GpprgRE...GRrpgeeGPrRgEGPgE....GPePeRRgrrE..GpprgRE...GRrpgeeGPrRgEGPgE....GPePeRRgrrE..GpprgRE...GRrpgeeGPrRgEGPgE....GPePeRRgrrE..GpprgRE...GRrpgeeGPrRgEGPgE....GPePeRRgrrE..GpprgRE...GRrpgeeGPrRgEGPgE....GPePeRRgrrE..GpprgRE...GRrpgeeGPrRgEGPg"
+      ],
+      "ref": [
+        335,
+        289,
+        86,
+        279,
+        12,
+        24.0,
+        8
+      ],
+      "metrics": [
+        335,
+        288,
+        86,
+        1761,
+        12,
+        24,
+        8
+      ],
+      "best": {
+        "metrics": {
+          "cost": 335,
+          "cycles": 288,
+          "area": 86,
+          "instructions": 1761,
+          "height": 12,
+          "width*2": 24,
+          "minimum hexagon": 8,
+          "overlap": 0,
+          "duplicate reagents": 0,
+          "duplicate products": 0,
+          "track self-overlap": 0,
+          "cabinet violations": 0,
+          "conduit violations": 0,
+          "maximum track gap^2": 1,
+          "cycle 5000 area": 86
+        },
+        "game": {
+          "cost": 335,
+          "cycles": 288,
+          "area": 86,
+          "completed": true,
+          "failures": [],
+          "events": [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              57,
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              68,
+              [
+                1,
+                1
+              ]
+            ],
+            [
+              101,
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              112,
+              [
+                2,
+                2
+              ]
+            ],
+            [
+              145,
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              156,
+              [
+                3,
+                3
+              ]
+            ],
+            [
+              189,
+              [
+                4,
+                3
+              ]
+            ],
+            [
+              200,
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              233,
+              [
+                5,
+                4
+              ]
+            ],
+            [
+              244,
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              277,
+              [
+                6,
+                5
+              ]
+            ],
+            [
+              288,
+              [
+                6,
+                6
+              ]
+            ]
+          ],
+          "trace_sha256": "9f9753828429c1ecae700d9fd21443180e8b6c6b15884334a5a4685217d6940a",
+          "legacy_cli": "SUCCESS: 335/288/86/1761"
+        },
+        "sha256": "c1dcbb4f2fa6f224bbcecac97afbe605197e1c79b5dd3f737c0fa85694982a89",
+        "total": 709,
+        "improvement": 1,
+        "file": "P294_SUM_709.solution"
+      }
+    }
+  ]
+}

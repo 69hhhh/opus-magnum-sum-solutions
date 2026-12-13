@@ -1,0 +1,130 @@
+Opus Magnum | Sum | AI-assisted optimizations
+
+These programs keep the public layouts linked below. I used an AI-assisted search to change individual arm instructions, opening timings and final deliveries. Each score was checked against the public Sum record on 14 December 2026 at 00:01 UTC+8. The original game simulation and omsim both confirmed the cost, cycles and area at completion. Replays are schematic diagrams rendered from the game traces.
+
+P312 Guipure Lace
+Sum 948 to 938   |   410g / 269c / 259a / 1570i
+P312_SUM_938.solution
+replays/P312_SUM_938.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/P312/410g-1574i-272c-266a-9h
+
+P248 Bandage Thread
+Sum 426 to 417   |   230g / 106c / 81a / 510i
+P248_SUM_417.solution
+replays/P248_SUM_417.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/P248/230g-67i-113c-83a-10h-13r-6a1-10h-L
+
+w3817956797 Faero Filament
+Sum 432 to 427   |   230g / 111c / 86a / 416i
+w3817956797_SUM_427.solution
+replays/w3817956797_SUM_427.mp4
+Public reference
+https://zlbb.faendir.com/l/om/09026c92/w3817956797/230g-116i-116c-86a-9h-15r-6a1-9h-L
+
+P274 Sparking Pyrite
+Sum 507 to 503   |   260g / 135c / 108a / 404i
+P274_SUM_503.solution
+replays/P274_SUM_503.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/P274/260g-69i-135c-112a-9h-14.5w-17b-22r-8a1-9h-2w1-2b1-L
+
+P278 Lapidary Saw
+Sum 597 to 593   |   335g / 121c / 137a / 631i
+P278_SUM_593.solution
+replays/P278_SUM_593.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/P278/335g-172i-122c-140a-21h-15.5r-10a1-2h1-L
+
+P314 Universal Ointment
+Sum 563 to 559   |   355g / 124c / 80a / 623i
+P314_SUM_559.solution
+replays/P314_SUM_559.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/P314/355g-95i-128c-80a-12h-10.5w-8b-17r-80a-12h-10.5w-8b-L
+
+P299 Blast Cordage
+Sum 385 to 382   |   205g / 85c / 92a / 353i
+P299_SUM_382.solution
+replays/P299_SUM_382.mp4
+Public reference
+https://zlbb.faendir.com/l/om/2a3cf12c/P299/205g-57i-88c-92a-7w-13r-10a1-7w-L
+
+P256 Lodestone
+Sum 491 to 489   |   250g / 183c / 56a / 891i
+P256_SUM_489.solution
+replays/P256_SUM_489.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/P256/250g-71i-185c-56a-8h-8w-6b-28r-56a-8h-8w-6b-L
+
+P306 Rockwool Fiber
+Sum 604 to 602   |   240g / 231c / 131a / 984i
+P306_SUM_602.solution
+replays/P306_SUM_602.mp4
+Public reference
+https://zlbb.faendir.com/l/om/85476211/P306/240g-151i-236c-128a-10w-34r-12a1-10w-L
+
+w3446276940 Material Salvage
+Sum 256 to 254   |   140g / 76c / 38a / 199i
+w3446276940_SUM_254.solution
+replays/w3446276940_SUM_254.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/w3446276940/140g-33i-78c-38a-7h-6.5w-5b-12r-38a-7h-6.5w-5b-TL
+
+w3584639567 Ravari's Road
+Sum 320 to 318   |   110g / 193c / 15a / 553i
+w3584639567_SUM_318.solution
+replays/w3584639567_SUM_318.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/w3584639567/110g-92i-195c-15a-5h-4w-4b-32r-15a-5h-4w-4b-TL
+
+P220 Experimental Catalyst
+Sum 495 to 494   |   260g / 149c / 85a / 487i
+P220_SUM_494.solution
+replays/P220_SUM_494.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/P220/260g-80i-150c-85a-9h-9.5w-8b-24r-85a-9h-9.5w-8b-L
+
+P271 High Explosive
+Sum 341 to 340   |   140g / 154c / 46a / 466i
+P271_SUM_340.solution
+replays/P271_SUM_340.mp4
+Public reference
+https://zlbb.faendir.com/l/om/cd64a8a2/P271/140g-75i-155c-46a-6h-7w-7b-24r-46a-6h-7w-7b-TL
+
+P284 Via Media
+Sum 366 to 365   |   170g / 150c / 45a / 435i
+P284_SUM_365.solution
+replays/P284_SUM_365.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/P284/170g-73i-150c-46a-6h-8w-10b-25r-2a1-6h-1w1-1b1-L
+
+P287 Leavening Agent
+Sum 351 to 350   |   170g / 134c / 46a / 462i
+P287_SUM_350.solution
+replays/P287_SUM_350.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/P287/170g-578i-135c-46a-8h-7.5w-6b-T
+
+P294 Storm-Sensing Potion
+Sum 710 to 709   |   335g / 288c / 86a / 1761i
+P294_SUM_709.solution
+replays/P294_SUM_709.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/P294/335g-279i-289c-86a-12h-12w-8b-44r-86a-12h-12w-8b-L
+
+Bandage Thread | Looping alternative
+Sum 426 to 418   |   230g / 106c / 82a / 67i
+P248_SUM_418_loop.solution
+replays/P248_SUM_418_loop.mp4
+Public reference
+https://zlbb.faendir.com/l/om/5565748b/P248/230g-67i-113c-83a-10h-13r-6a1-10h-L
+
+Faero Filament | Looping alternative
+Sum 432 to 429   |   230g / 113c / 86a / 116i
+w3817956797_SUM_429_loop.solution
+replays/w3817956797_SUM_429_loop.mp4
+Public reference
+https://zlbb.faendir.com/l/om/09026c92/w3817956797/230g-116i-116c-86a-9h-15r-6a1-9h-L
+
