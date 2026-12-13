@@ -1,5 +1,7 @@
 # Opus Magnum · 16 关 Sum 成绩与回放
 
+[Solver source and build instructions](solver/README.md)
+
 北京时间 2026 年 12 月 14 日 00:01，按 [Sum 公开榜](https://zlbb.faendir.com/categories/SUM) 逐关对照，16 份停机解和其中 2 关的循环解均严格低于各自关卡的榜首。全部沿用公开榜首的机器布局，由 AI 辅助搜索机械臂的指令和时序。尚未向社区投稿，未主张全局最优。
 
 Sum 取首次通关时的金币、周期和面积之和，越小越好。各关独立排名。点击关卡可查询当前榜首，点击新分下载解法。基准链接指向本次优化所用的具体文件。
